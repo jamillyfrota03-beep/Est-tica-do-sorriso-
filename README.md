@@ -6,8 +6,7 @@ Página de vendas de uma página só, com botão de agendamento pelo WhatsApp.
 
 Abra o `index.html` e troque:
 
-1. **WhatsApp**: no topo do `<body>`, coloque seu número entre as aspas de `WHATSAPP_NUMERO = ""` (só números, com 55 + DDD). Enquanto estiver vazio, os botões levam ao seu Instagram.
-2. **CRO**: no rodapé, troque `CRO-CE 00000` pelo seu número de inscrição.
+1. **WhatsApp**: no topo do `<body>`, coloque seu número entre as aspas de `WHATSAPP_NUMERO = ""` (só números, com 55 + DDD). Enquanto estiver vazio, os botões levam à seção "Agendar" no fim da página.
 
 As fotos e vídeos dos casos já estão na pasta `img/`.
 
