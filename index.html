@@ -83,6 +83,13 @@ a{color:inherit}
 .pair img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 #tetraciclina .vis{max-width:520px;margin-inline:auto}
 .pair.duo{grid-template-columns:1fr 1fr}
+.feat{display:grid;gap:30px;justify-items:center}
+.feat .txt{max-width:640px}
+.feat .ft{font-size:clamp(28px,3.4vw,40px)}
+.feat .fp{font-size:17.5px;color:var(--mute);margin:14px auto 0}
+.feat .fv{max-width:620px;width:100%;margin-inline:auto;background:#111;border-color:#2a2420}
+.feat .fv .pair img{aspect-ratio:401/576;height:auto}
+.feat .fv .pair figure{background:#111}
 .ttl{display:flex;gap:14px;align-items:center;background:var(--tp);color:var(--white);border-radius:18px;padding:16px 22px;box-shadow:0 18px 36px rgba(124,99,82,.22);max-width:420px}
 .ttl .ic{background:rgba(255,255,255,.18)}.ttl .ic svg{stroke:var(--white)}
 .ttl h3{color:var(--white);font-size:21px;line-height:1.2}
@@ -329,6 +336,23 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
   </div>
 
   <div class="blocks">
+    <article class="feat" id="detalhes">
+      <div class="txt rv ctr">
+        <p class="k">Caso real · estética do sorriso</p>
+        <h3 class="ft">O poder dos pequenos detalhes</h3>
+        <p class="fp">Pequenos ajustes no sorriso mudam a <mark>expressão do rosto inteiro</mark>. O sorriso é pensado junto com o rosto, para um resultado harmônico e natural.</p>
+      </div>
+      <div class="rv">
+        <div class="vis fv">
+          <div class="pair duo">
+            <figure><img src="img/rosto-antes.jpg" alt="Antes: sorriso contido, olhos desfocados para preservar a identidade" loading="lazy" width="401" height="576"><span class="tg l">Antes</span></figure>
+            <figure><img src="img/rosto-depois.jpg" alt="Depois: sorriso harmônico, olhos desfocados para preservar a identidade" loading="lazy" width="401" height="576"><span class="tg l">Depois</span></figure>
+          </div>
+        </div>
+        <p class="hint">Olhos desfocados para preservar a identidade da paciente.</p>
+      </div>
+    </article>
+
     <article class="blk" id="estetica">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Clareamento e recontorno</h3><small>Um sorriso mais claro e harmônico</small></div></div>
