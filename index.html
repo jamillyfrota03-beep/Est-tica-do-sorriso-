@@ -217,8 +217,8 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 .wd{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(4px);transition:opacity .7s,transform .8s cubic-bezier(.2,.7,.2,1),filter .7s}
 .on .wd,.split.on .wd{opacity:1;transform:none;filter:none}
 /* fotos revelam como cortina */
-.vis.rv,.rv>.vis{clip-path:inset(0 0 100% 0 round 28px);transition:clip-path 1.2s cubic-bezier(.7,0,.2,1)}
-.vis.rv.on,.rv.on>.vis{clip-path:inset(-20px -20px -20px -20px round 28px)}
+.rv>.vis{clip-path:inset(0 0 100% 0 round 28px);transition:clip-path 1.2s cubic-bezier(.7,0,.2,1)}
+.rv.on>.vis{clip-path:inset(-20px -20px -20px -20px round 28px)}
 .vis img,.vis video{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
 .vis:hover .main img,.vis:hover .main video,.vis:hover .pair img{transform:scale(1.04)}
 .vis .main,.pair figure{overflow:hidden}
@@ -239,7 +239,7 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 @keyframes breathe{50%{transform:scale(1.03)}}
 .why .ic{transition:transform .4s}.why div:hover .ic{transform:translateY(-4px) rotate(-6deg)}
 .steps b{transition:transform .4s}.steps div:hover b{transform:scale(1.12)}
-@media (prefers-reduced-motion:reduce){.wd,.txt li,.txt .ttl{opacity:1;transform:none;filter:none}.vis.rv,.rv>.vis{clip-path:none}mark{background-size:100% 100%}.prog{display:none}}
+@media (prefers-reduced-motion:reduce){.wd,.txt li,.txt .ttl{opacity:1;transform:none;filter:none}.rv>.vis{clip-path:none}mark{background-size:100% 100%}.prog{display:none}}
 </style>
 </head>
 <body>
@@ -405,9 +405,11 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
         </ul>
         <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em aparelho estético. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
-      <div class="vis rv"><span class="note">Caso real</span>
+      <div class="rv">
+      <div class="vis"><span class="note">Caso real</span>
         <div class="main"><video src="img/estetico-video.mp4" poster="img/estetico-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo de sorriso com aparelho estético de braquetes cerâmicos" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--nude)"></video></div>
         <div class="main" style="margin-top:12px"><img src="img/orto-estetico-v.jpg" alt="Sorriso com aparelho ortodôntico estético de braquetes cerâmicos" loading="lazy" style="aspect-ratio:16/9;object-position:50% 58%"></div>
+      </div>
       </div>
     </article>
 
@@ -424,7 +426,7 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
         </ul>
         <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em aparelho ortodôntico. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
-      <div class="vis rv"><div class="main"><img src="img/orto-metal-h.jpg" alt="Sorriso com aparelho ortodôntico metálico e borrachinhas rosa" loading="lazy" style="aspect-ratio:4/3.3;object-position:50% 50%"></div></div>
+      <div class="rv"><div class="vis"><div class="main"><img src="img/orto-metal-h.jpg" alt="Sorriso com aparelho ortodôntico metálico e borrachinhas rosa" loading="lazy" style="aspect-ratio:4/3.3;object-position:50% 50%"></div></div></div>
     </article>
 
     <article class="blk rev" id="reabilitacao">
