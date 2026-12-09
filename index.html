@@ -83,6 +83,10 @@ a{color:inherit}
 .pair img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
 #tetraciclina .vis{max-width:520px;margin-inline:auto}
 .pair.duo{grid-template-columns:1fr 1fr}
+.done{font:600 12px/1 Manrope,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--tp2);margin:24px 0 -6px}
+.feat .done{margin:22px 0 10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.chips span{border:1px solid var(--tp);color:var(--cf);background:var(--white);font-size:14px;font-weight:600;padding:8px 16px;border-radius:999px}
 .feat{display:grid;gap:30px;justify-items:center}
 .feat .txt{max-width:640px}
 .feat .ft{font-size:clamp(28px,3.4vw,40px)}
@@ -304,9 +308,9 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
     </div>
   </div>
   <div class="svcs rv">
-    <a href="#facetas"><span class="ic"><svg><use href="#i-gem"/></svg></span>Facetas em resina</a>
+    <a href="#tetraciclina"><span class="ic"><svg><use href="#i-gem"/></svg></span>Facetas em resina</a>
     <a href="#estetica"><span class="ic"><svg><use href="#i-spark"/></svg></span>Clareamento dental</a>
-    <a href="#estetica"><span class="ic"><svg><use href="#i-shape"/></svg></span>Recontorno estético</a>
+    <a href="#facetas"><span class="ic"><svg><use href="#i-shape"/></svg></span>Reanatomização estética</a>
     <a href="#estetico"><span class="ic"><svg><use href="#i-brace"/></svg></span>Aparelho estético</a>
     <a href="#metalico"><span class="ic"><svg><use href="#i-brace"/></svg></span>Aparelho metálico</a>
     <a href="#reabilitacao"><span class="ic"><svg><use href="#i-tooth"/></svg></span>Reabilitação e prótese</a>
@@ -338,9 +342,11 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
   <div class="blocks">
     <article class="feat" id="detalhes">
       <div class="txt rv ctr">
-        <p class="k">Caso real · estética do sorriso</p>
+        <p class="k">Caso real · reabilitação oral</p>
         <h3 class="ft">O poder dos pequenos detalhes</h3>
-        <p class="fp">Pequenos ajustes no sorriso mudam a <mark>expressão do rosto inteiro</mark>. O sorriso é pensado junto com o rosto, para um resultado harmônico e natural.</p>
+        <p class="fp">Na prótese total, cada detalhe de cor, forma e tamanho dos dentes muda a <mark>expressão do rosto inteiro</mark>. O sorriso é pensado junto com o rosto, para um resultado harmônico e natural.</p>
+        <p class="done">O que foi feito neste caso</p>
+        <div class="chips"><span>Reabilitação oral com prótese total</span></div>
       </div>
       <div class="rv">
         <div class="vis fv">
@@ -355,20 +361,19 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 
     <article class="blk" id="estetica">
       <div class="txt rv">
-        <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Clareamento e recontorno</h3><small>Um sorriso mais claro e harmônico</small></div></div>
+        <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Clareamento e reanatomização</h3><small>Um sorriso mais claro e harmônico</small></div></div>
         <p class="hook">Às vezes, o que incomoda é só um detalhe.</p>
-        <p>Um dente mais amarelado, uma ponta desigual. O <mark>clareamento devolve o branco natural</mark> e o recontorno ajusta essas pequenas diferenças. O sorriso fica mais leve, <mark>sem mudar quem você é</mark>.</p>
+        <p>Um dente mais amarelado, uma ponta desigual. O <mark>clareamento devolve o branco natural</mark> e a reanatomização ajusta essas pequenas diferenças. O sorriso fica mais leve, <mark>sem mudar quem você é</mark>.</p>
+        <p class="done">O que foi feito neste caso</p>
         <ul>
-          <li>Clareamento de consultório e caseiro supervisionado</li>
-          <li>Ajuste fino de formato e proporção dos dentes</li>
-          <li>Procedimentos conservadores, sem desgaste desnecessário</li>
-          <li>Resultado em poucas sessões</li>
+          <li>Protocolo de clareamento</li>
+          <li>Reanatomização estética</li>
         </ul>
-        <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em clareamento e recontorno. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
+        <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em clareamento e reanatomização estética. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv">
         <div class="vis tall"><span class="note">Caso real</span>
-          <div class="cmp v" style="aspect-ratio:547/817"><img src="img/c1-antes-v.jpg" alt="Clareamento e recontorno, antes"><img class="af" src="img/c1-depois-v.jpg" alt="Clareamento e recontorno, depois"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg b">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do clareamento e recontorno"></div>
+          <div class="cmp v" style="aspect-ratio:547/817"><img src="img/c1-antes-v.jpg" alt="Clareamento e reanatomização, antes"><img class="af" src="img/c1-depois-v.jpg" alt="Clareamento e reanatomização, depois"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg b">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do clareamento e recontorno"></div>
         </div>
         <p class="hint">Arraste a linha para cima e para baixo para comparar</p>
       </div>
@@ -376,19 +381,18 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 
     <article class="blk rev" id="facetas">
       <div class="txt rv">
-        <div class="ttl"><span class="ic"><svg><use href="#i-gem"/></svg></span><div><h3>Recontorno, facetas e prótese</h3><small>Cor, forma e proporção redesenhadas</small></div></div>
+        <div class="ttl"><span class="ic"><svg><use href="#i-gem"/></svg></span><div><h3>Reanatomização e prótese</h3><small>Forma, proporção e dentes de volta</small></div></div>
         <p class="hook">Mudar o sorriso sem medo de ficar artificial.</p>
-        <p>Neste caso, recontorno, facetas em resina e prótese trabalharam juntos para corrigir cor, formato e espaços e devolver proporção ao sorriso. O objetivo é que as pessoas notem que <mark>você está mais bonita(o)</mark>, não que você “fez os dentes”.</p>
+        <p>Neste caso, a reanatomização estética e a prótese parcial removível trabalharam juntas para devolver forma, proporção e os dentes que faltavam. O objetivo é que as pessoas notem que <mark>você está mais bonita(o)</mark>, não que você “fez os dentes”.</p>
+        <p class="done">O que foi feito neste caso</p>
         <ul>
-          <li>Desgaste mínimo ou nenhum na maioria dos casos</li>
-          <li>Correção de cor, forma e pequenos espaços</li>
-          <li>Prótese integrada ao sorriso, com a mesma cor e brilho</li>
-          <li>Resultado natural, feito sob medida</li>
+          <li>Reanatomização estética</li>
+          <li>Reabilitação oral com prótese parcial removível</li>
         </ul>
-        <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em recontorno, facetas e prótese. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
+        <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em reanatomização estética e prótese. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv">
-        <div class="vis tall"><span class="note">Caso real</span><div class="main"><video src="img/facetas-video.mp4" poster="img/facetas-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do caso de recontorno, facetas e prótese" style="display:block;width:100%;aspect-ratio:360/602;object-fit:cover;background:var(--nude)"></video></div></div>
+        <div class="vis tall"><span class="note">Caso real</span><div class="main"><video src="img/facetas-video.mp4" poster="img/facetas-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do caso de reanatomização estética e prótese" style="display:block;width:100%;aspect-ratio:360/602;object-fit:cover;background:var(--nude)"></video></div></div>
       </div>
     </article>
 
@@ -397,11 +401,9 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
         <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Casos estéticos complexos</h3><small>Quando o clareamento não é suficiente</small></div></div>
         <p class="hook">Quando já se tentou de tudo, o caso pede um olhar mais cuidadoso.</p>
         <p>Neste caso, as manchas por tetraciclina ficavam <mark>dentro do dente</mark> e não saíam com limpeza nem só com clareamento. Com facetas em resina, a cor volta a ser <mark>uniforme e luminosa</mark>, com textura e brilho naturais.</p>
+        <p class="done">O que foi feito neste caso</p>
         <ul>
-          <li>Manchas intensas, escurecimentos e desgastes</li>
-          <li>Cor uniforme, sem aspecto artificial</li>
-          <li>Forma e proporção ajustadas ao seu sorriso</li>
-          <li>Avaliação individual para indicar a melhor técnica</li>
+          <li>Facetas em resina</li>
         </ul>
         <a href="#" class="btn js-whats" data-msg="Olá! Acho que meu caso é mais complexo e gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
@@ -454,17 +456,17 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
         <div class="ttl"><span class="ic"><svg><use href="#i-tooth"/></svg></span><div><h3>Reabilitação e prótese</h3><small>Função, conforto e estética de volta</small></div></div>
         <p class="hook">Voltar a comer o que gosta e a sorrir sem receio.</p>
         <p>Perder ou desgastar dentes mexe com a mastigação e com a autoestima. A reabilitação devolve o <mark>conforto</mark> e a <mark>segurança para sorrir e conversar</mark>. Com provisórios estéticos, você não fica sem dente durante o tratamento.</p>
+        <p class="done">O que foi feito neste caso</p>
         <ul>
-          <li>Próteses fixas, removíveis e totais</li>
-          <li>Provisórios estéticos desde as primeiras etapas</li>
-          <li>Placa para bruxismo</li>
-          <li>Planejamento de cor e forma para o seu rosto</li>
+          <li>Facetas em resina</li>
+          <li>Reanatomização estética</li>
+          <li>Reabilitação oral com prótese parcial removível</li>
         </ul>
         <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em reabilitação ou prótese. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv">
         <div class="vis"><span class="note">Caso real</span>
-          <div class="cmp" style="aspect-ratio:900/560"><img src="img/r-antes.jpg" alt="Recontorno e prótese, antes" loading="lazy"><img class="af" src="img/r-depois.jpg" alt="Recontorno e prótese, depois" loading="lazy"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg r">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois da reabilitação com prótese"></div>
+          <div class="cmp" style="aspect-ratio:900/560"><img src="img/r-antes.jpg" alt="Facetas, reanatomização e prótese, antes" loading="lazy"><img class="af" src="img/r-depois.jpg" alt="Facetas, reanatomização e prótese, depois" loading="lazy"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg r">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois da reabilitação com prótese"></div>
         </div>
         <p class="hint">Arraste para comparar o antes e o depois</p>
       </div>
