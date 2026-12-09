@@ -256,6 +256,40 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 .why .ic{transition:transform .4s}.why div:hover .ic{transform:translateY(-4px) rotate(-6deg)}
 .steps b{transition:transform .4s}.steps div:hover b{transform:scale(1.12)}
 @media (prefers-reduced-motion:reduce){.wd,.txt li,.txt .ttl{opacity:1;transform:none;filter:none}.rv>.vis{clip-path:none}mark{background-size:100% 100%}.prog{display:none}}
+
+/* ===== versão enxuta e colorida ===== */
+.band{padding-block:clamp(52px,6.5vw,88px)}
+.steps div{padding:22px 20px}
+.blk{--ac:var(--tp);background:color-mix(in srgb,var(--ac) 15%,#FBF8F4);border-radius:34px;padding:clamp(22px,4vw,52px);border:1px solid color-mix(in srgb,var(--ac) 18%,transparent)}
+.blk .ttl{background:var(--ac);box-shadow:0 18px 36px color-mix(in srgb,var(--ac) 35%,transparent)}
+.blk .txt p.hook{color:var(--ac);filter:brightness(.82)}
+.blk .txt p.hook::before{background:var(--ac)}
+.blk .done{color:var(--ac);filter:brightness(.8)}
+.blk .btn:not(.soft){background:var(--ac);box-shadow:0 12px 26px color-mix(in srgb,var(--ac) 35%,transparent)}
+.blk .btn:not(.soft):hover{filter:brightness(.9)}
+.blk .vis .note{background:var(--ac)}
+.txt ul{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 26px}
+.txt li{background:var(--white);border:1px solid color-mix(in srgb,var(--ac,var(--tp)) 35%,transparent);border-radius:999px;padding:7px 14px 7px 10px;font-size:14px;font-weight:600;color:var(--ink);align-items:center;gap:8px}
+.txt li::before{margin-top:0;background-color:color-mix(in srgb,var(--ac,var(--tp)) 20%,white)}
+.small-note{font-size:14px!important;color:var(--mute)!important;margin-top:10px!important}
+.blocks{gap:clamp(28px,4vw,44px)}
+/* faixa escura */
+.feel.dark{background:#3A2C25}
+.feel.dark h2{color:#F6EEE6}
+.feel.dark .list li{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14);color:#F1E4D8}
+.feel.dark .list li::before{color:#D9A99A}
+.feel.dark .list li:hover{border-color:#D9A99A;box-shadow:0 18px 34px rgba(0,0,0,.25)}
+.feel.dark .close{color:#EAD3C4}
+.feel.dark .close mark{color:#fff;background-image:linear-gradient(transparent 58%,rgba(201,143,126,.55) 58%)}
+/* passos coloridos */
+.steps div:nth-child(1) b{background:#F2DCD5;color:#9A5F52}
+.steps div:nth-child(2) b{background:#EFE3CF;color:#8A6B3A}
+.steps div:nth-child(3) b{background:#E7DEE6;color:#6E5468}
+.steps div:nth-child(4) b{background:#DFE5DA;color:#56634F}
+.steps div{border-top:4px solid #E3D7CB}
+.steps div:nth-child(1){border-top-color:#C98F7E}.steps div:nth-child(2){border-top-color:#B89A6A}.steps div:nth-child(3){border-top-color:#9C7F92}.steps div:nth-child(4){border-top-color:#7D8A74}
+/* CTA em degradê */
+.cta .box{background:linear-gradient(120deg,#5E4A3D,#A3604B 70%,#C98F7E)}
 </style>
 </head>
 <body>
@@ -287,7 +321,6 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
   <a href="#" class="logo">Estética do Sorriso</a>
   <ul>
     <li><a href="#tratamentos">Tratamentos</a></li>
-    <li><a href="#descubra">Descubra o seu</a></li>
     <li><a href="#como-funciona">Como funciona</a></li>
     <li><a href="#duvidas">Dúvidas</a></li>
   </ul>
@@ -300,10 +333,10 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
     <div class="rv">
       <p class="k">Odontologia estética · Ortodontia · Reabilitação</p>
       <h1 class="split">Volte a sorrir <em>sem pensar duas vezes,</em> em qualquer foto.</h1>
-      <p class="sub">Um sorriso bonito, natural e <mark>com a sua cara</mark>. Feito com calma, do primeiro contato ao resultado, para você se olhar no espelho e se reconhecer.</p>
+      <p class="sub">Um sorriso bonito, natural e <mark>com a sua cara</mark>.</p>
       <div class="acts">
         <a href="#" class="btn js-whats"><svg><use href="#wa"/></svg>Agende sua avaliação</a>
-        <a href="#descubra" class="btn soft">Descubra seu tratamento</a>
+        <a href="#tratamentos" class="btn soft">Ver casos reais</a>
       </div>
     </div>
   </div>
@@ -318,10 +351,9 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 </div></header>
 
 <!-- VOCÊ SE RECONHECE -->
-<section class="band feel" id="voce"><div class="w">
+<section class="band feel dark" id="voce"><div class="w">
   <div class="ctr">
-    <h2 class="rv split">Você se reconhece em alguma dessas frases?</h2>
-    <p class="lead rv">Para quem é exigente com a própria imagem, os detalhes fazem toda a diferença.</p>
+    <h2 class="rv split">Você se reconhece?</h2>
   </div>
   <ul class="list">
     <li class="rv">Meu sorriso é bonito, mas sinto que falta algum detalhe.</li>
@@ -336,7 +368,7 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 <section class="band" id="tratamentos"><div class="w">
   <div class="ctr">
     <h2 class="rv split">Cada sorriso tem uma história. Veja algumas.</h2>
-    <p class="lead rv">Casos reais, com resultados naturais e feitos sob medida para cada rosto.</p>
+    
   </div>
 
   <div class="blocks">
@@ -344,7 +376,7 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
       <div class="txt rv ctr">
         <p class="k">Caso real · reabilitação oral</p>
         <h3 class="ft">O poder dos pequenos detalhes</h3>
-        <p class="fp">Na prótese total, cada detalhe de cor, forma e tamanho dos dentes muda a <mark>expressão do rosto inteiro</mark>. O sorriso é pensado junto com o rosto, para um resultado harmônico e natural.</p>
+        <p class="fp">Cada detalhe da prótese muda a <mark>expressão do rosto inteiro</mark>.</p>
         <p class="done">O que foi feito neste caso</p>
         <div class="chips"><span>Reabilitação oral com prótese total</span></div>
       </div>
@@ -359,11 +391,10 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
       </div>
     </article>
 
-    <article class="blk" id="estetica">
+    <article class="blk" id="estetica" style="--ac:#B07A6E">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Clareamento e reanatomização</h3><small>Um sorriso mais claro e harmônico</small></div></div>
         <p class="hook">Às vezes, o que incomoda é só um detalhe.</p>
-        <p>Um dente mais amarelado, uma ponta desigual. O <mark>clareamento devolve o branco natural</mark> e a reanatomização ajusta essas pequenas diferenças. O sorriso fica mais leve, <mark>sem mudar quem você é</mark>.</p>
         <p class="done">O que foi feito neste caso</p>
         <ul>
           <li>Protocolo de clareamento</li>
@@ -379,11 +410,10 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
       </div>
     </article>
 
-    <article class="blk rev" id="facetas">
+    <article class="blk rev" id="facetas" style="--ac:#5E4A3D">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-gem"/></svg></span><div><h3>Reanatomização e prótese</h3><small>Forma, proporção e dentes de volta</small></div></div>
         <p class="hook">Mudar o sorriso sem medo de ficar artificial.</p>
-        <p>Neste caso, a reanatomização estética e a prótese parcial removível trabalharam juntas para devolver forma, proporção e os dentes que faltavam. O objetivo é que as pessoas notem que <mark>você está mais bonita(o)</mark>, não que você “fez os dentes”.</p>
         <p class="done">O que foi feito neste caso</p>
         <ul>
           <li>Reanatomização estética</li>
@@ -396,11 +426,10 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
       </div>
     </article>
 
-    <article class="blk" id="tetraciclina">
+    <article class="blk" id="tetraciclina" style="--ac:#A68552">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Casos estéticos complexos</h3><small>Quando o clareamento não é suficiente</small></div></div>
         <p class="hook">Quando já se tentou de tudo, o caso pede um olhar mais cuidadoso.</p>
-        <p>Neste caso, as manchas por tetraciclina ficavam <mark>dentro do dente</mark> e não saíam com limpeza nem só com clareamento. Com facetas em resina, a cor volta a ser <mark>uniforme e luminosa</mark>, com textura e brilho naturais.</p>
         <p class="done">O que foi feito neste caso</p>
         <ul>
           <li>Facetas em resina</li>
@@ -414,16 +443,14 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
       </div>
     </article>
 
-    <article class="blk rev" id="estetico">
+    <article class="blk rev" id="estetico" style="--ac:#8A6A7C">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-brace"/></svg></span><div><h3>Aparelho estético</h3><small>Alinhamento com discrição</small></div></div>
         <p class="hook">Alinhar os dentes sem abrir mão da sua imagem.</p>
-        <p>Os braquetes cerâmicos têm a cor próxima à do dente e <mark>quase não aparecem</mark>. Você segue em reuniões, eventos e fotos com a mesma segurança durante todo o tratamento.</p>
         <ul>
-          <li>Braquetes cerâmicos, discretos ao sorrir</li>
-          <li>Dentes alinhados e mordida equilibrada</li>
-          <li>Acompanhamento mensal com ajustes</li>
-          <li>Pode ser seguido de clareamento e recontorno</li>
+          <li>Braquetes cerâmicos</li>
+          <li>Quase invisível</li>
+          <li>Ajustes mensais</li>
         </ul>
         <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em aparelho estético. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
@@ -435,27 +462,24 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
       </div>
     </article>
 
-    <article class="blk small" id="metalico">
+    <article class="blk small" id="metalico" style="--ac:#6F7D68">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-brace"/></svg></span><div><h3>Aparelho metálico</h3><small>Eficiente e personalizável</small></div></div>
         <p class="hook">Dentes alinhados mudam o sorriso e a mastigação.</p>
-        <p>O aparelho metálico é uma opção <mark>eficiente</mark> para corrigir alinhamento e mordida, e as borrachinhas coloridas deixam o caminho com <mark>a sua personalidade</mark>.</p>
         <ul>
-          <li>Tratamento eficiente para diversos casos</li>
-          <li>Borrachinhas na cor que você escolher</li>
-          <li>Manutenções mensais acompanhadas de perto</li>
-          <li>Ortopedia dos maxilares quando indicada</li>
+          <li>Borrachinhas coloridas</li>
+          <li>Ajustes mensais</li>
+          <li>Ortopedia quando indicada</li>
         </ul>
         <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em aparelho ortodôntico. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv"><div class="vis"><span class="note">Instalação</span><div class="main"><video src="img/metalico-video.mp4" poster="img/metalico-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo da instalação do aparelho metálico" style="display:block;width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--nude)"></video></div></div></div>
     </article>
 
-    <article class="blk rev" id="reabilitacao">
+    <article class="blk rev" id="reabilitacao" style="--ac:#A3604B">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-tooth"/></svg></span><div><h3>Reabilitação e prótese</h3><small>Função, conforto e estética de volta</small></div></div>
         <p class="hook">Voltar a comer o que gosta e a sorrir sem receio.</p>
-        <p>Perder ou desgastar dentes mexe com a mastigação e com a autoestima. A reabilitação devolve o <mark>conforto</mark> e a <mark>segurança para sorrir e conversar</mark>. Com provisórios estéticos, você não fica sem dente durante o tratamento.</p>
         <p class="done">O que foi feito neste caso</p>
         <ul>
           <li>Facetas em resina</li>
@@ -477,29 +501,21 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 
 <!-- DIFERENCIAIS -->
 <section class="why band"><div class="w grid">
-  <div class="rv"><span class="ic"><svg><use href="#i-plan"/></svg></span><h3>Escuta de verdade</h3><p>Antes de qualquer procedimento, uma conversa sem pressa para entender o que você deseja e o que espera do resultado.</p></div>
-  <div class="rv"><span class="ic"><svg><use href="#i-shield"/></svg></span><h3>Natural, com a sua cara</h3><p>Cor, forma e proporção pensadas para o seu rosto. Bonito sem parecer artificial.</p></div>
-  <div class="rv"><span class="ic"><svg><use href="#i-heart"/></svg></span><h3>Seu tempo respeitado</h3><p>Hora marcada, atendimento individual e acompanhamento próximo, do primeiro contato até depois do resultado.</p></div>
+  <div class="rv"><span class="ic"><svg><use href="#i-plan"/></svg></span><h3>Escuta de verdade</h3><p>Conversa sem pressa antes de tudo.</p></div>
+  <div class="rv"><span class="ic"><svg><use href="#i-shield"/></svg></span><h3>Natural, com a sua cara</h3><p>Bonito sem parecer artificial.</p></div>
+  <div class="rv"><span class="ic"><svg><use href="#i-heart"/></svg></span><h3>Seu tempo respeitado</h3><p>Hora marcada e atendimento individual.</p></div>
 </div></section>
 
-<!-- QUIZ -->
-<section class="band" id="descubra"><div class="w quiz">
-  <div>
-    <p class="k rv">Em 30 segundos</p>
-    <h2 class="rv split">Descubra o tratamento ideal para o seu sorriso</h2>
-    <p class="lead rv">Responda três perguntas rápidas e receba uma indicação inicial. A confirmação vem na avaliação, com o planejamento do seu caso.</p>
-  </div>
-  <div class="qbox rv" id="qbox" aria-live="polite"></div>
-</div></section>
+
 
 <!-- COMO FUNCIONA -->
 <section class="band" id="como-funciona" style="background:var(--bg2)"><div class="w">
-  <div class="ctr"><h2 class="rv split">Como funciona</h2><p class="lead rv">Do primeiro contato ao novo sorriso, em quatro etapas.</p></div>
+  <div class="ctr"><h2 class="rv split">Como funciona</h2></div>
   <div class="steps">
-    <div class="rv"><b>1</b><h4>Contato</h4><p>Você manda uma mensagem no WhatsApp, do seu jeito, sem compromisso.</p></div>
-    <div class="rv"><b>2</b><h4>Avaliação com limpeza</h4><p>Limpeza completa, exame, fotos e uma conversa sem pressa sobre o que você deseja.</p></div>
-    <div class="rv"><b>3</b><h4>Planejamento</h4><p>Plano de tratamento e orçamento claros, sem surpresas.</p></div>
-    <div class="rv"><b>4</b><h4>Transformação</h4><p>Execução cuidadosa de cada detalhe, até você se reconhecer no espelho.</p></div>
+    <div class="rv"><b>1</b><h4>Contato</h4><p>Mensagem no WhatsApp.</p></div>
+    <div class="rv"><b>2</b><h4>Avaliação com limpeza</h4><p>Limpeza completa, exame e fotos.</p></div>
+    <div class="rv"><b>3</b><h4>Planejamento</h4><p>Plano e orçamento claros.</p></div>
+    <div class="rv"><b>4</b><h4>Transformação</h4><p>Cada detalhe com cuidado.</p></div>
   </div>
 </div></section>
 
@@ -509,7 +525,7 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
     <div class="txt rv">
       <div class="ttl"><span class="ic"><svg><use href="#i-plan"/></svg></span><div><h3>Planejamento digital do sorriso</h3><small>Proporção estudada com cuidado</small></div></div>
       <p class="hook">Cada detalhe estudado antes de começar.</p>
-      <p>Quando o caso pede, fotos e recursos digitais ajudam a analisar <mark>proporção, simetria e linha do sorriso</mark> em relação ao seu rosto. A necessidade é avaliada caso a caso, na consulta.</p>
+      <p class="small-note">Quando o caso pede, avaliado na consulta.</p>
       <a href="#" class="btn js-whats" data-msg="Olá! Gostaria de saber mais sobre o planejamento do sorriso e agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
     </div>
     <div class="rv"><div class="vis tall" style="max-width:340px"><div class="main"><video src="img/planejamento-digital.mp4" poster="img/planejamento-digital.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo de planejamento digital do sorriso" style="display:block;width:100%;aspect-ratio:540/788;object-fit:cover;background:var(--nude)"></video></div></div></div>
@@ -520,18 +536,18 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 <section class="band" id="duvidas"><div class="w">
   <div class="ctr"><h2 class="rv split">Perguntas frequentes</h2></div>
   <div class="faq">
-    <details><summary>As facetas em resina desgastam os dentes?</summary><p>Na maioria dos casos o desgaste é mínimo ou nenhum. Isso é definido na avaliação, de acordo com o seu sorriso.</p></details>
-    <details><summary>O resultado fica natural?</summary><p>Sim. O planejamento considera o formato do rosto, os lábios e o tom de pele, para o sorriso ficar harmônico e com a sua identidade.</p></details>
-    <details><summary>Quanto tempo leva o tratamento?</summary><p>Depende do caso. O clareamento costuma levar de 2 a 4 semanas; facetas e recontorno, poucas sessões. A ortodontia é acompanhada mês a mês. Você recebe o cronograma no planejamento.</p></details>
-    <details><summary>Qual é o investimento?</summary><p>O valor depende do tratamento e do número de dentes. Depois da avaliação você recebe um orçamento detalhado e as condições de pagamento.</p></details>
-    <details><summary>Como faço para agendar?</summary><p>É só chamar no WhatsApp: você recebe o endereço, os horários disponíveis e já reserva a sua avaliação.</p></details>
+    <details><summary>As facetas em resina desgastam os dentes?</summary><p>Na maioria dos casos, mínimo ou nenhum. Definido na avaliação.</p></details>
+    <details><summary>O resultado fica natural?</summary><p>Sim. Cor e forma pensadas para o seu rosto.</p></details>
+    <details><summary>Quanto tempo leva o tratamento?</summary><p>Depende do caso. Você recebe o cronograma na avaliação.</p></details>
+    <details><summary>Qual é o investimento?</summary><p>Depende do caso. Você recebe o orçamento detalhado após a avaliação.</p></details>
+    <details><summary>Como faço para agendar?</summary><p>Pelo WhatsApp, com os horários disponíveis.</p></details>
   </div>
 </div></section>
 
 <!-- CTA -->
 <section class="cta" id="agendar" style="padding-bottom:clamp(48px,7vw,90px)"><div class="w">
   <div class="box rv">
-    <div><h2>O sorriso que combina com quem você é.</h2><p>O primeiro passo é uma conversa. Mande uma mensagem no WhatsApp e agende sua avaliação, com cada etapa explicada.</p></div>
+    <div><h2>O sorriso que combina com quem você é.</h2><p>O primeiro passo é uma conversa.</p></div>
     <a href="#" class="btn js-whats"><svg><use href="#wa"/></svg>Agende sua avaliação</a>
   </div>
 </div></section>
@@ -603,41 +619,6 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
     cmps.forEach(c => demo.observe(c));
   }
 
-  const Q = [
-    { q: "O que mais te incomoda no seu sorriso hoje?", k: "inc", o: [["cor", "A cor dos dentes"], ["forma", "O formato ou tamanho"], ["alinh", "Dentes desalinhados"], ["falta", "Dentes desgastados ou ausentes"]] },
-    { q: "Como você imagina o resultado?", k: "res", o: [["natural", "Natural, só que melhor"], ["marcante", "Mais branco e marcante"], ["func", "Mastigar e sorrir com conforto"], ["discreto", "Mudança discreta"]] },
-    { q: "Quando você gostaria de começar?", k: "qd", o: [["ja", "O quanto antes"], ["mes", "Nos próximos meses"], ["evento", "Tenho um evento especial"], ["pesq", "Ainda estou pesquisando"]] }
-  ];
-  const R = {
-    cor: { t: "Clareamento dental", d: ["Dentes mais claros com segurança", "Técnica de consultório e caseira supervisionada", "Pode ser combinado com recontorno"] },
-    forma: { t: "Facetas em resina", d: ["Corrigem forma, tamanho e pequenas imperfeições", "Desgaste mínimo ou nenhum", "Forma e cor pensadas para o seu rosto"] },
-    alinh: { t: "Aparelho ortodôntico", d: ["Opção estética (cerâmica) ou metálica", "Acompanhamento mensal", "Pode ser seguido de clareamento e recontorno"] },
-    falta: { t: "Reabilitação e prótese", d: ["Devolve função e estética", "Provisório estético desde as primeiras etapas", "Prótese planejada para o seu rosto"] }
-  };
-  const ans = {}; let cur = 0;
-  const box = document.getElementById("qbox");
-  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  const draw = () => {
-    if (cur < Q.length) {
-      const q = Q[cur];
-      box.innerHTML = `<div class="qstep">Pergunta ${cur + 1} de ${Q.length}</div><div class="qbar"><i style="width:${(cur + 1) / Q.length * 100}%"></i></div>
-        <h3>${esc(q.q)}</h3><div class="opts">${q.o.map(([v, l]) => `<button type="button" class="opt" data-v="${v}" aria-pressed="${ans[q.k] === v}">${esc(l)}</button>`).join("")}</div>
-        <div class="qnav">${cur ? '<button type="button" class="back">← Voltar</button>' : "<span></span>"}</div>`;
-      box.querySelectorAll(".opt").forEach(b => b.addEventListener("click", () => { ans[q.k] = b.dataset.v; b.setAttribute("aria-pressed", "true"); setTimeout(() => { cur++; draw(); }, 250); }));
-    } else {
-      const r = R[ans.inc] || R.forma;
-      const extra = ans.qd === "evento" ? "Como você tem um evento, vale agendar logo para o planejamento caber no seu prazo." : "Na avaliação, o seu caso é planejado em detalhe.";
-      const labels = Q.map(q => q.o.find(o => o[0] === ans[q.k])?.[1]).filter(Boolean);
-      const msg = "Olá! Fiz o teste no site e o indicado foi " + r.t + ". " + labels.join(" · ") + ". Gostaria de agendar uma avaliação.";
-      box.innerHTML = `<div class="res"><div class="qstep">Sua indicação inicial</div><div class="qbar"><i style="width:100%"></i></div>
-        <p>O caminho mais indicado para você é</p><p class="pick">${esc(r.t)}</p>
-        <ul>${r.d.map(x => `<li>${esc(x)}</li>`).join("")}</ul><p>${esc(extra)}</p>
-        <div class="qnav"><button type="button" class="back">Refazer</button><a class="btn" id="qgo"><svg><use href="#wa"/></svg>Agendar avaliação</a></div></div>`;
-      setLink(box.querySelector("#qgo"), msg);
-    }
-    box.querySelector(".back")?.addEventListener("click", () => { if (cur >= Q.length) { cur = 0; for (const k in ans) delete ans[k]; } else cur--; draw(); });
-  };
-  draw();
 }
 </script>
 </body>
