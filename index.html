@@ -87,8 +87,9 @@ a{color:inherit}
 .feat .txt{max-width:640px}
 .feat .ft{font-size:clamp(28px,3.4vw,40px)}
 .feat .fp{font-size:17.5px;color:var(--mute);margin:14px auto 0}
-.feat .fv{max-width:560px;width:100%;margin-inline:auto}
-.feat>.rv{width:100%}
+.feat .fv{max-width:620px;width:100%;margin-inline:auto;background:#111;border-color:#2a2420}
+.feat .fv .pair img{aspect-ratio:401/576;height:auto}
+.feat .fv .pair figure{background:#111}
 .ttl{display:flex;gap:14px;align-items:center;background:var(--tp);color:var(--white);border-radius:18px;padding:16px 22px;box-shadow:0 18px 36px rgba(124,99,82,.22);max-width:420px}
 .ttl .ic{background:rgba(255,255,255,.18)}.ttl .ic svg{stroke:var(--white)}
 .ttl h3{color:var(--white);font-size:21px;line-height:1.2}
@@ -337,15 +338,18 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
   <div class="blocks">
     <article class="feat" id="detalhes">
       <div class="txt rv ctr">
-        <p class="k">Estética do sorriso</p>
+        <p class="k">Caso real · estética do sorriso</p>
         <h3 class="ft">O poder dos pequenos detalhes</h3>
         <p class="fp">Pequenos ajustes no sorriso mudam a <mark>expressão do rosto inteiro</mark>. O sorriso é pensado junto com o rosto, para um resultado harmônico e natural.</p>
       </div>
       <div class="rv">
-        <div class="vis fv"><span class="note">Caso real</span>
-          <div class="cmp" style="aspect-ratio:750/435"><img src="img/rosto-antes.jpg" alt="Sorriso antes do tratamento" loading="lazy"><img class="af" src="img/rosto-depois.jpg" alt="Sorriso depois do tratamento" loading="lazy"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg r">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do sorriso"></div>
+        <div class="vis fv">
+          <div class="pair duo">
+            <figure><img src="img/rosto-antes.jpg" alt="Antes: sorriso contido, olhos desfocados para preservar a identidade" loading="lazy" width="401" height="576"><span class="tg l">Antes</span></figure>
+            <figure><img src="img/rosto-depois.jpg" alt="Depois: sorriso harmônico, olhos desfocados para preservar a identidade" loading="lazy" width="401" height="576"><span class="tg l">Depois</span></figure>
+          </div>
         </div>
-        <p class="hint">Arraste para comparar o antes e o depois</p>
+        <p class="hint">Olhos desfocados para preservar a identidade da paciente.</p>
       </div>
     </article>
 
