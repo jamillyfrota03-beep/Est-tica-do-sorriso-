@@ -48,6 +48,10 @@ a{color:inherit}
 
 /* hero */
 .hero{position:relative;padding:clamp(40px,6vw,80px) 0 0;background:linear-gradient(var(--bg2),var(--bg))}
+.hero.solo .grid{grid-template-columns:1fr;text-align:center;justify-items:center}
+.hero.solo .acts{justify-content:center}
+.hero.solo p.sub{margin-inline:auto}
+.hero.solo h1{max-width:16ch;margin-inline:auto}
 .hero .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
 .hero h1{font-size:clamp(36px,5vw,58px)}
 .hero h1 em{font-style:italic;color:var(--tp2)}
@@ -201,6 +205,7 @@ footer .logo{font-size:22px}
 .txt p.hook{font:italic 500 clamp(22px,2.3vw,28px)/1.3 "Playfair Display",Georgia,serif;color:var(--cf);margin:26px 0 0;text-wrap:balance;position:relative;padding-left:20px}
 .txt p.hook::before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:3px;border-radius:3px;background:var(--tp);transform:scaleY(0);transform-origin:top;transition:transform .9s .3s cubic-bezier(.2,.7,.2,1)}
 .txt.on p.hook::before{transform:scaleY(1)}
+.txt p+.btn{margin-top:28px}
 .txt p.hook+p{font-size:16.5px;margin-top:14px}
 mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-repeat 0 0/0% 100%;color:var(--ink);font-weight:600;padding:0 2px;transition:background-size 1.1s .5s cubic-bezier(.2,.7,.2,1)}
 .on mark,.on .on mark{background-size:100% 100%}
@@ -279,21 +284,16 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 </div></nav>
 
 <!-- HERO -->
-<header class="hero"><div class="w">
+<header class="hero solo"><div class="w">
   <div class="grid">
     <div class="rv">
       <p class="k">Odontologia estética · Ortodontia · Reabilitação</p>
-      <h1 class="split">Volte a sorrir <em>sem pensar duas vezes</em>, em qualquer foto.</h1>
+      <h1 class="split">Volte a sorrir <em>sem pensar duas vezes,</em> em qualquer foto.</h1>
       <p class="sub">Um sorriso bonito, natural e <mark>com a sua cara</mark>. Feito com calma, do primeiro contato ao resultado, para você se olhar no espelho e se reconhecer.</p>
       <div class="acts">
         <a href="#" class="btn js-whats"><svg><use href="#wa"/></svg>Agende sua avaliação</a>
         <a href="#descubra" class="btn soft">Descubra seu tratamento</a>
       </div>
-    </div>
-    <div class="art rv" aria-hidden="true">
-      <div class="disc"></div>
-      <div class="a1"><video src="img/planejamento-digital.mp4" poster="img/planejamento-digital.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
-      <div class="chip"><span class="ic"><svg><use href="#i-plan"/></svg></span><span><b>Planejamento digital</b>do sorriso</span></div>
     </div>
   </div>
   <div class="svcs rv">
@@ -383,11 +383,7 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
       </div>
       <div class="rv">
         <div class="vis"><span class="note">Caso real</span>
-          <div class="main" style="margin-bottom:12px"><video src="img/complexo-video.mp4" poster="img/complexo-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do antes e depois do caso estético complexo" style="display:block;width:100%;aspect-ratio:960/574;object-fit:cover;background:var(--nude)"></video></div>
-          <div class="pair duo">
-            <figure><img src="img/tetra-antes.jpg" alt="Antes: dentes com manchamento por tetraciclina" loading="lazy" width="800" height="600"><span class="tg l">Antes</span></figure>
-            <figure><img src="img/tetra-depois.jpg" alt="Depois: facetas em resina com cor uniforme" loading="lazy" width="800" height="600"><span class="tg l">Depois</span></figure>
-          </div>
+          <div class="main"><video src="img/complexo-video.mp4" poster="img/complexo-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do antes e depois do caso estético complexo" style="display:block;width:100%;aspect-ratio:960/574;object-fit:cover;background:var(--nude)"></video></div>
         </div>
       </div>
     </article>
@@ -479,6 +475,19 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
     <div class="rv"><b>3</b><h4>Planejamento</h4><p>Plano de tratamento e orçamento claros, sem surpresas.</p></div>
     <div class="rv"><b>4</b><h4>Transformação</h4><p>Execução cuidadosa de cada detalhe, até você se reconhecer no espelho.</p></div>
   </div>
+</div></section>
+
+<!-- PLANEJAMENTO DIGITAL -->
+<section class="band" id="planejamento"><div class="w">
+  <article class="blk rev">
+    <div class="txt rv">
+      <div class="ttl"><span class="ic"><svg><use href="#i-plan"/></svg></span><div><h3>Planejamento digital do sorriso</h3><small>Proporção estudada com cuidado</small></div></div>
+      <p class="hook">Cada detalhe estudado antes de começar.</p>
+      <p>Quando o caso pede, fotos e recursos digitais ajudam a analisar <mark>proporção, simetria e linha do sorriso</mark> em relação ao seu rosto. A necessidade é avaliada caso a caso, na consulta.</p>
+      <a href="#" class="btn js-whats" data-msg="Olá! Gostaria de saber mais sobre o planejamento do sorriso e agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
+    </div>
+    <div class="rv"><div class="vis tall" style="max-width:340px"><div class="main"><video src="img/planejamento-digital.mp4" poster="img/planejamento-digital.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo de planejamento digital do sorriso" style="display:block;width:100%;aspect-ratio:540/788;object-fit:cover;background:var(--nude)"></video></div></div></div>
+  </article>
 </div></section>
 
 <!-- FAQ -->
