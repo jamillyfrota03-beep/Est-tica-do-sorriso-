@@ -72,8 +72,12 @@ a{color:inherit}
 .blocks{display:grid;gap:clamp(64px,9vw,110px);margin-top:clamp(48px,7vw,80px)}
 .blk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
 .blk.rev .txt{order:2}
-.blk.small{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)}
-.blk.small .vis{max-width:380px;margin-left:auto;padding:14px}
+.blk.small{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}
+.blk.small .vis{max-width:380px;margin-right:auto;padding:14px}
+.pair{display:grid;gap:12px}
+.pair figure{position:relative;margin:0;border-radius:16px;overflow:hidden;background:var(--nude)}
+.pair img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+#tetraciclina .vis{max-width:440px;margin-inline:auto}
 .ttl{display:flex;gap:14px;align-items:center;background:var(--tp);color:var(--white);border-radius:18px;padding:16px 22px;box-shadow:0 18px 36px rgba(124,99,82,.22);max-width:420px}
 .ttl .ic{background:rgba(255,255,255,.18)}.ttl .ic svg{stroke:var(--white)}
 .ttl h3{color:var(--white);font-size:21px;line-height:1.2}
@@ -176,6 +180,8 @@ footer .logo{font-size:22px}
   .hero .grid,.blk,.quiz{grid-template-columns:1fr}
   .art{max-width:420px;margin:0 auto}
   .blk.rev .txt{order:0}
+  .blk.small{grid-template-columns:1fr}
+  .blk.small .vis{margin-inline:auto}
   .svcs{grid-template-columns:1fr 1fr;padding:14px}
   .why .grid{grid-template-columns:1fr}
   .steps{grid-template-columns:1fr 1fr}
@@ -293,7 +299,29 @@ footer .logo{font-size:22px}
       </div>
     </article>
 
-    <article class="blk" id="estetico">
+    <article class="blk" id="tetraciclina">
+      <div class="txt rv">
+        <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Manchas por tetraciclina</h3><small>Cor uniforme em casos complexos</small></div></div>
+        <p>As manchas causadas por tetraciclina ficam dentro da estrutura do dente e não saem com limpeza nem só com clareamento. Com facetas em resina, a cor volta a ser uniforme e luminosa, com textura e brilho naturais.</p>
+        <ul>
+          <li>Indicado para manchas acinzentadas ou em faixas</li>
+          <li>Cor uniforme, sem aspecto artificial</li>
+          <li>Forma e proporção ajustadas ao seu sorriso</li>
+          <li>Avaliação individual para indicar a melhor técnica</li>
+        </ul>
+        <a href="#" class="btn js-whats" data-msg="Olá! Tenho manchas nos dentes (tetraciclina) e gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
+      </div>
+      <div class="rv">
+        <div class="vis"><span class="note">Caso real</span>
+          <div class="pair">
+            <figure><img src="img/tetra-antes.jpg" alt="Antes: dentes com manchamento por tetraciclina" loading="lazy" width="800" height="600"><span class="tg l">Antes</span></figure>
+            <figure><img src="img/tetra-depois.jpg" alt="Depois: facetas em resina com cor uniforme" loading="lazy" width="800" height="600"><span class="tg l">Depois</span></figure>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <article class="blk rev" id="estetico">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-brace"/></svg></span><div><h3>Aparelho estético</h3><small>Alinhamento com discrição</small></div></div>
         <p>Os braquetes cerâmicos têm a cor próxima à do dente e quase não aparecem no sorriso. É a escolha de quem quer alinhar os dentes sem abrir mão da estética durante o tratamento.</p>
@@ -308,7 +336,7 @@ footer .logo{font-size:22px}
       <div class="vis rv"><div class="main"><img src="img/orto-estetico-v.jpg" alt="Sorriso com aparelho ortodôntico estético de braquetes cerâmicos" loading="lazy" style="aspect-ratio:4/4.4;object-position:50% 55%"></div></div>
     </article>
 
-    <article class="blk rev small" id="metalico">
+    <article class="blk small" id="metalico">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-brace"/></svg></span><div><h3>Aparelho metálico</h3><small>Eficiente e personalizável</small></div></div>
         <p>O aparelho fixo metálico é uma opção eficiente para corrigir o alinhamento dos dentes e a mordida. As borrachinhas coloridas deixam o tratamento com a sua personalidade.</p>
@@ -323,7 +351,7 @@ footer .logo{font-size:22px}
       <div class="vis rv"><div class="main"><img src="img/orto-metal-h.jpg" alt="Sorriso com aparelho ortodôntico metálico e borrachinhas rosa" loading="lazy" style="aspect-ratio:4/3.3;object-position:50% 50%"></div></div>
     </article>
 
-    <article class="blk" id="reabilitacao">
+    <article class="blk rev" id="reabilitacao">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-tooth"/></svg></span><div><h3>Reabilitação e prótese</h3><small>Função, conforto e estética de volta</small></div></div>
         <p>Para quem perdeu ou desgastou dentes, a reabilitação devolve a mastigação, o conforto e a confiança para sorrir. Provisórios estéticos garantem que você não fique sem dente durante o tratamento.</p>
