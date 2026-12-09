@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estética do Sorriso · Facetas, clareamento e ortodontia</title>
 <meta name="claude:search" content="Landing page de consultório odontológico em tons claros de bege, nude e taupe, com cantos arredondados. Abertura com fotos de sorrisos em arco e cartão de ícones dos tratamentos, blocos de cada tratamento alternando foto e texto, comparadores de antes e depois, teste que indica o tratamento e perguntas frequentes. Funciona como site de clínica de estética do sorriso.">
-<meta name="description" content="Facetas em resina, clareamento, recontorno estético, ortodontia e reabilitação com planejamento digital. Agende sua avaliação.">
+<meta name="description" content="Facetas em resina, clareamento, recontorno estético, ortodontia e reabilitação. Agende sua avaliação.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
@@ -56,11 +56,9 @@ a{color:inherit}
 .hero .btn{padding:0 22px}
 .art{position:relative;aspect-ratio:1/1.02;max-width:520px;margin-left:auto;width:100%}
 .art .disc{position:absolute;inset:4% 0 6% 6%;border-radius:50%;background:radial-gradient(circle at 40% 35%,#F3EAE0,#E2D3C3 70%)}
-.art .a1{position:absolute;left:18%;top:2%;width:52%;aspect-ratio:3/4.1;border-radius:999px 999px 22px 22px;overflow:hidden;box-shadow:0 30px 60px rgba(94,74,61,.25);border:6px solid var(--white)}
-.art .a1 img{height:100%;object-position:50% 50%}
-.art .a2{position:absolute;right:0;bottom:0;width:36%;aspect-ratio:540/788;border-radius:22px;overflow:hidden;box-shadow:0 24px 50px rgba(94,74,61,.25);border:6px solid var(--white);transform:rotate(3deg)}
-.art .a2 video{display:block;width:100%;height:100%;object-fit:cover;background:var(--nude)}
-.art .chip{position:absolute;left:0;bottom:12%;background:var(--white);border-radius:16px;padding:12px 16px;box-shadow:0 16px 34px rgba(94,74,61,.18);font-size:13px;line-height:1.35;display:flex;gap:10px;align-items:center}
+.art .a1{position:absolute;left:22%;top:0;width:58%;aspect-ratio:540/788;border-radius:999px 999px 22px 22px;overflow:hidden;box-shadow:0 30px 60px rgba(94,74,61,.25);border:6px solid var(--white)}
+.art .a1 video{display:block;width:100%;height:100%;object-fit:cover;background:var(--nude)}
+.art .chip{position:absolute;left:4%;bottom:14%;background:var(--white);border-radius:16px;padding:12px 16px;box-shadow:0 16px 34px rgba(94,74,61,.18);font-size:13px;line-height:1.35;display:flex;gap:10px;align-items:center}
 .art .chip b{display:block;font-size:14px}
 
 /* cartão de ícones */
@@ -74,6 +72,8 @@ a{color:inherit}
 .blocks{display:grid;gap:clamp(64px,9vw,110px);margin-top:clamp(48px,7vw,80px)}
 .blk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
 .blk.rev .txt{order:2}
+.blk.small{grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr)}
+.blk.small .vis{max-width:380px;margin-left:auto;padding:14px}
 .ttl{display:flex;gap:14px;align-items:center;background:var(--tp);color:var(--white);border-radius:18px;padding:16px 22px;box-shadow:0 18px 36px rgba(124,99,82,.22);max-width:420px}
 .ttl .ic{background:rgba(255,255,255,.18)}.ttl .ic svg{stroke:var(--white)}
 .ttl h3{color:var(--white);font-size:21px;line-height:1.2}
@@ -99,10 +99,7 @@ a{color:inherit}
 .tg.l{left:12px}.tg.r{right:12px}
 /* comparador vertical: a linha corre de cima para baixo */
 .vis.tall{max-width:440px;margin-inline:auto}
-.clip{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px;align-items:center;margin-top:16px}
-.clip video{display:block;width:100%;aspect-ratio:360/602;object-fit:cover;border-radius:16px;background:var(--nude)}
-.clip b{display:block;font:500 20px/1.2 "Playfair Display",serif;margin-bottom:6px}
-.clip p{margin:0;font-size:14px;color:var(--mute)}
+#facetas .vis.tall{max-width:340px}
 .cmp.v .af{clip-path:inset(var(--p) 0 0 0)}
 .cmp.v .ln{top:var(--p);bottom:auto;left:0;right:0;width:auto;height:2px;margin:-1px 0 0}
 .cmp.v .kn{top:var(--p);left:50%;pointer-events:auto;cursor:ns-resize;touch-action:none}
@@ -229,7 +226,7 @@ footer .logo{font-size:22px}
     <div class="rv">
       <p class="k">Odontologia estética · Ortodontia · Reabilitação</p>
       <h1>Realce seu sorriso com <em>naturalidade, segurança</em> e sofisticação.</h1>
-      <p class="sub">Tratamentos planejados digitalmente para o seu rosto e o seu jeito de sorrir, com atendimento individual do primeiro contato ao resultado.</p>
+      <p class="sub">Tratamentos pensados para o seu rosto e o seu jeito de sorrir, com atendimento individual do primeiro contato ao resultado.</p>
       <div class="acts">
         <a href="#" class="btn js-whats"><svg><use href="#wa"/></svg>Agende sua avaliação</a>
         <a href="#descubra" class="btn soft">Descubra seu tratamento</a>
@@ -237,9 +234,8 @@ footer .logo{font-size:22px}
     </div>
     <div class="art rv" aria-hidden="true">
       <div class="disc"></div>
-      <div class="a1"><img src="img/orto-estetico-v.jpg" alt=""></div>
-      <div class="a2"><video src="img/planejamento-digital.mp4" poster="img/planejamento-digital.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
-      <div class="chip"><span class="ic"><svg><use href="#i-plan"/></svg></span><span><b>Planejamento digital</b>você vê antes de começar</span></div>
+      <div class="a1"><video src="img/planejamento-digital.mp4" poster="img/planejamento-digital.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
+      <div class="chip"><span class="ic"><svg><use href="#i-plan"/></svg></span><span><b>Planejamento digital</b>do sorriso</span></div>
     </div>
   </div>
   <div class="svcs rv">
@@ -283,21 +279,17 @@ footer .logo{font-size:22px}
     <article class="blk rev" id="facetas">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-gem"/></svg></span><div><h3>Facetas e recontorno</h3><small>Cor, forma e proporção redesenhadas</small></div></div>
-        <p>As facetas em resina corrigem cor, formato, tamanho e pequenos espaços entre os dentes. Com o recontorno, o sorriso ganha proporção e harmonia, desenhado para o seu rosto no planejamento digital.</p>
+        <p>As facetas em resina corrigem cor, formato, tamanho e pequenos espaços entre os dentes. Com o recontorno, o sorriso ganha proporção e harmonia, pensado para o seu rosto.</p>
         <ul>
           <li>Desgaste mínimo ou nenhum na maioria dos casos</li>
           <li>Correção de cor, forma e pequenos espaços</li>
-          <li>Planejamento digital antes de começar</li>
+          <li>Forma e cor pensadas para o seu rosto</li>
           <li>Resultado natural, feito sob medida</li>
         </ul>
         <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em facetas e recontorno. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv">
-        <div class="vis"><span class="note">Caso real</span>
-          <div class="cmp" style="aspect-ratio:670/275"><img src="img/c2-antes-h.jpg" alt="Facetas e recontorno, antes" loading="lazy"><img class="af" src="img/c2-depois-h.jpg" alt="Facetas e recontorno, depois" loading="lazy"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg r">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois das facetas e recontorno"></div>
-          <div class="clip"><video src="img/facetas-video.mp4" poster="img/facetas-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do caso de facetas e recontorno"></video><div><b>O caso em vídeo</b><p>Cor, forma e proporção redesenhadas para o rosto do paciente.</p></div></div>
-        </div>
-        <p class="hint">Arraste a linha para os lados para comparar</p>
+        <div class="vis tall"><span class="note">Caso real</span><div class="main"><video src="img/facetas-video.mp4" poster="img/facetas-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do caso de facetas e recontorno" style="display:block;width:100%;aspect-ratio:360/602;object-fit:cover;background:var(--nude)"></video></div></div>
       </div>
     </article>
 
@@ -316,7 +308,7 @@ footer .logo{font-size:22px}
       <div class="vis rv"><div class="main"><img src="img/orto-estetico-v.jpg" alt="Sorriso com aparelho ortodôntico estético de braquetes cerâmicos" loading="lazy" style="aspect-ratio:4/4.4;object-position:50% 55%"></div></div>
     </article>
 
-    <article class="blk rev" id="metalico">
+    <article class="blk rev small" id="metalico">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-brace"/></svg></span><div><h3>Aparelho metálico</h3><small>Eficiente e personalizável</small></div></div>
         <p>O aparelho fixo metálico é uma opção eficiente para corrigir o alinhamento dos dentes e a mordida. As borrachinhas coloridas deixam o tratamento com a sua personalidade.</p>
@@ -344,9 +336,8 @@ footer .logo{font-size:22px}
         <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em reabilitação ou prótese. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv">
-        <div class="vis"><span class="note">Casos reais</span>
+        <div class="vis"><span class="note">Caso real</span>
           <div class="cmp" style="aspect-ratio:900/560"><img src="img/r-antes.jpg" alt="Recontorno e prótese, antes" loading="lazy"><img class="af" src="img/r-depois.jpg" alt="Recontorno e prótese, depois" loading="lazy"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg r">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois da reabilitação com prótese"></div>
-          <div class="cmp" style="aspect-ratio:660/368;margin-top:14px"><img src="img/co-antes.jpg" alt="Provisório estético, antes" loading="lazy"><img class="af" src="img/co-depois.jpg" alt="Provisório estético, depois" loading="lazy"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg r">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do provisório estético"></div>
         </div>
         <p class="hint">Arraste para comparar o antes e o depois</p>
       </div>
@@ -357,7 +348,7 @@ footer .logo{font-size:22px}
 
 <!-- DIFERENCIAIS -->
 <section class="why band"><div class="w grid">
-  <div class="rv"><span class="ic"><svg><use href="#i-plan"/></svg></span><h3>Planejamento digital</h3><p>Fotos, exame completo e um plano claro antes de começar, para você saber aonde vai chegar.</p></div>
+  <div class="rv"><span class="ic"><svg><use href="#i-plan"/></svg></span><h3>Avaliação completa</h3><p>Exame, fotos e uma conversa sem pressa para entender o que você deseja.</p></div>
   <div class="rv"><span class="ic"><svg><use href="#i-shield"/></svg></span><h3>Resultado natural</h3><p>Cor, forma e proporção pensadas para o seu rosto. Bonito sem parecer artificial.</p></div>
   <div class="rv"><span class="ic"><svg><use href="#i-heart"/></svg></span><h3>Atendimento individual</h3><p>Hora marcada, tempo para conversar e acompanhamento depois do resultado.</p></div>
 </div></section>
@@ -378,7 +369,7 @@ footer .logo{font-size:22px}
   <div class="steps">
     <div class="rv"><b>1</b><h4>Contato</h4><p>Você chama no WhatsApp e escolhe o melhor horário para a avaliação.</p></div>
     <div class="rv"><b>2</b><h4>Avaliação</h4><p>Exame completo, fotos e uma conversa sem pressa sobre o que você deseja.</p></div>
-    <div class="rv"><b>3</b><h4>Planejamento</h4><p>Projeto digital do seu sorriso e orçamento claro, sem surpresas.</p></div>
+    <div class="rv"><b>3</b><h4>Planejamento</h4><p>Plano de tratamento e orçamento claros, sem surpresas.</p></div>
     <div class="rv"><b>4</b><h4>Transformação</h4><p>Execução cuidadosa de cada detalhe e acompanhamento depois.</p></div>
   </div>
 </div></section>
@@ -451,7 +442,7 @@ footer .logo{font-size:22px}
   ];
   const R = {
     cor: { t: "Clareamento dental", d: ["Dentes mais claros com segurança", "Técnica de consultório e caseira supervisionada", "Pode ser combinado com recontorno"] },
-    forma: { t: "Facetas em resina", d: ["Corrigem forma, tamanho e pequenas imperfeições", "Desgaste mínimo ou nenhum", "Planejamento digital antes de começar"] },
+    forma: { t: "Facetas em resina", d: ["Corrigem forma, tamanho e pequenas imperfeições", "Desgaste mínimo ou nenhum", "Forma e cor pensadas para o seu rosto"] },
     alinh: { t: "Aparelho ortodôntico", d: ["Opção estética (cerâmica) ou metálica", "Acompanhamento mensal", "Pode ser seguido de clareamento e recontorno"] },
     falta: { t: "Reabilitação e prótese", d: ["Devolve função e estética", "Provisório estético desde as primeiras etapas", "Prótese planejada para o seu rosto"] }
   };
