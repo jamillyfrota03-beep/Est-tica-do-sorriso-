@@ -77,7 +77,8 @@ a{color:inherit}
 .pair{display:grid;gap:12px}
 .pair figure{position:relative;margin:0;border-radius:16px;overflow:hidden;background:var(--nude)}
 .pair img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-#tetraciclina .vis{max-width:440px;margin-inline:auto}
+#tetraciclina .vis{max-width:520px;margin-inline:auto}
+.pair.duo{grid-template-columns:1fr 1fr}
 .ttl{display:flex;gap:14px;align-items:center;background:var(--tp);color:var(--white);border-radius:18px;padding:16px 22px;box-shadow:0 18px 36px rgba(124,99,82,.22);max-width:420px}
 .ttl .ic{background:rgba(255,255,255,.18)}.ttl .ic svg{stroke:var(--white)}
 .ttl h3{color:var(--white);font-size:21px;line-height:1.2}
@@ -351,38 +352,39 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 
     <article class="blk rev" id="facetas">
       <div class="txt rv">
-        <div class="ttl"><span class="ic"><svg><use href="#i-gem"/></svg></span><div><h3>Facetas e recontorno</h3><small>Cor, forma e proporção redesenhadas</small></div></div>
+        <div class="ttl"><span class="ic"><svg><use href="#i-gem"/></svg></span><div><h3>Recontorno, facetas e prótese</h3><small>Cor, forma e proporção redesenhadas</small></div></div>
         <p class="hook">Mudar o sorriso sem medo de ficar artificial.</p>
-        <p>As facetas em resina corrigem cor, formato, tamanho e pequenos espaços, e o recontorno traz proporção. O objetivo é que as pessoas notem que <mark>você está mais bonita(o)</mark>, não que você “fez os dentes”.</p>
+        <p>Neste caso, recontorno, facetas em resina e prótese trabalharam juntos para corrigir cor, formato e espaços e devolver proporção ao sorriso. O objetivo é que as pessoas notem que <mark>você está mais bonita(o)</mark>, não que você “fez os dentes”.</p>
         <ul>
           <li>Desgaste mínimo ou nenhum na maioria dos casos</li>
           <li>Correção de cor, forma e pequenos espaços</li>
-          <li>Forma e cor pensadas para o seu rosto</li>
+          <li>Prótese integrada ao sorriso, com a mesma cor e brilho</li>
           <li>Resultado natural, feito sob medida</li>
         </ul>
-        <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em facetas e recontorno. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
+        <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em recontorno, facetas e prótese. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv">
-        <div class="vis tall"><span class="note">Caso real</span><div class="main"><video src="img/facetas-video.mp4" poster="img/facetas-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do caso de facetas e recontorno" style="display:block;width:100%;aspect-ratio:360/602;object-fit:cover;background:var(--nude)"></video></div></div>
+        <div class="vis tall"><span class="note">Caso real</span><div class="main"><video src="img/facetas-video.mp4" poster="img/facetas-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do caso de recontorno, facetas e prótese" style="display:block;width:100%;aspect-ratio:360/602;object-fit:cover;background:var(--nude)"></video></div></div>
       </div>
     </article>
 
     <article class="blk" id="tetraciclina">
       <div class="txt rv">
-        <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Manchas por tetraciclina</h3><small>Cor uniforme em casos complexos</small></div></div>
-        <p class="hook">Se você já tentou de tudo e as manchas continuam, a culpa não é sua.</p>
-        <p>As manchas por tetraciclina ficam <mark>dentro do dente</mark> e não saem com limpeza nem só com clareamento. Com facetas em resina, a cor volta a ser <mark>uniforme e luminosa</mark>, com textura e brilho naturais.</p>
+        <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Casos estéticos complexos</h3><small>Quando o clareamento não é suficiente</small></div></div>
+        <p class="hook">Quando já se tentou de tudo, o caso pede um olhar mais cuidadoso.</p>
+        <p>Neste caso, as manchas por tetraciclina ficavam <mark>dentro do dente</mark> e não saíam com limpeza nem só com clareamento. Com facetas em resina, a cor volta a ser <mark>uniforme e luminosa</mark>, com textura e brilho naturais.</p>
         <ul>
-          <li>Indicado para manchas acinzentadas ou em faixas</li>
+          <li>Manchas intensas, escurecimentos e desgastes</li>
           <li>Cor uniforme, sem aspecto artificial</li>
           <li>Forma e proporção ajustadas ao seu sorriso</li>
           <li>Avaliação individual para indicar a melhor técnica</li>
         </ul>
-        <a href="#" class="btn js-whats" data-msg="Olá! Tenho manchas nos dentes (tetraciclina) e gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
+        <a href="#" class="btn js-whats" data-msg="Olá! Acho que meu caso é mais complexo e gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv">
         <div class="vis"><span class="note">Caso real</span>
-          <div class="pair">
+          <div class="main" style="margin-bottom:12px"><video src="img/complexo-video.mp4" poster="img/complexo-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do antes e depois do caso estético complexo" style="display:block;width:100%;aspect-ratio:960/574;object-fit:cover;background:var(--nude)"></video></div>
+          <div class="pair duo">
             <figure><img src="img/tetra-antes.jpg" alt="Antes: dentes com manchamento por tetraciclina" loading="lazy" width="800" height="600"><span class="tg l">Antes</span></figure>
             <figure><img src="img/tetra-depois.jpg" alt="Depois: facetas em resina com cor uniforme" loading="lazy" width="800" height="600"><span class="tg l">Depois</span></figure>
           </div>
