@@ -99,6 +99,10 @@ a{color:inherit}
 .tg.l{left:12px}.tg.r{right:12px}
 /* comparador vertical: a linha corre de cima para baixo */
 .vis.tall{max-width:440px;margin-inline:auto}
+.clip{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:18px;align-items:center;margin-top:16px}
+.clip video{display:block;width:100%;aspect-ratio:360/602;object-fit:cover;border-radius:16px;background:var(--nude)}
+.clip b{display:block;font:500 20px/1.2 "Playfair Display",serif;margin-bottom:6px}
+.clip p{margin:0;font-size:14px;color:var(--mute)}
 .cmp.v .af{clip-path:inset(var(--p) 0 0 0)}
 .cmp.v .ln{top:var(--p);bottom:auto;left:0;right:0;width:auto;height:2px;margin:-1px 0 0}
 .cmp.v .kn{top:var(--p);left:50%;pointer-events:auto;cursor:ns-resize;touch-action:none}
@@ -239,7 +243,7 @@ footer .logo{font-size:22px}
     </div>
   </div>
   <div class="svcs rv">
-    <a href="#estetica"><span class="ic"><svg><use href="#i-gem"/></svg></span>Facetas em resina</a>
+    <a href="#facetas"><span class="ic"><svg><use href="#i-gem"/></svg></span>Facetas em resina</a>
     <a href="#estetica"><span class="ic"><svg><use href="#i-spark"/></svg></span>Clareamento dental</a>
     <a href="#estetica"><span class="ic"><svg><use href="#i-shape"/></svg></span>Recontorno estético</a>
     <a href="#estetico"><span class="ic"><svg><use href="#i-brace"/></svg></span>Aparelho estético</a>
@@ -258,15 +262,15 @@ footer .logo{font-size:22px}
   <div class="blocks">
     <article class="blk" id="estetica">
       <div class="txt rv">
-        <div class="ttl"><span class="ic"><svg><use href="#i-gem"/></svg></span><div><h3>Facetas, clareamento e recontorno</h3><small>Um sorriso mais claro e harmônico</small></div></div>
-        <p>Combinando facetas em resina, clareamento e recontorno, é possível corrigir cor, forma e pequenas imperfeições com o mínimo de intervenção. Tudo planejado para que o resultado combine com o seu rosto e pareça natural.</p>
+        <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Clareamento e recontorno</h3><small>Um sorriso mais claro e harmônico</small></div></div>
+        <p>O clareamento devolve o branco natural dos dentes e o recontorno ajusta pequenas diferenças de formato e tamanho. Juntos, deixam o sorriso mais claro e harmônico sem mudar quem você é.</p>
         <ul>
-          <li>Desgaste mínimo ou nenhum na maioria dos casos</li>
           <li>Clareamento de consultório e caseiro supervisionado</li>
           <li>Ajuste fino de formato e proporção dos dentes</li>
+          <li>Procedimentos conservadores, sem desgaste desnecessário</li>
           <li>Resultado em poucas sessões</li>
         </ul>
-        <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em facetas, clareamento ou recontorno. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
+        <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em clareamento e recontorno. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv">
         <div class="vis tall"><span class="note">Caso real</span>
@@ -276,7 +280,28 @@ footer .logo{font-size:22px}
       </div>
     </article>
 
-    <article class="blk rev" id="estetico">
+    <article class="blk rev" id="facetas">
+      <div class="txt rv">
+        <div class="ttl"><span class="ic"><svg><use href="#i-gem"/></svg></span><div><h3>Facetas e recontorno</h3><small>Cor, forma e proporção redesenhadas</small></div></div>
+        <p>As facetas em resina corrigem cor, formato, tamanho e pequenos espaços entre os dentes. Com o recontorno, o sorriso ganha proporção e harmonia, desenhado para o seu rosto no planejamento digital.</p>
+        <ul>
+          <li>Desgaste mínimo ou nenhum na maioria dos casos</li>
+          <li>Correção de cor, forma e pequenos espaços</li>
+          <li>Planejamento digital antes de começar</li>
+          <li>Resultado natural, feito sob medida</li>
+        </ul>
+        <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em facetas e recontorno. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
+      </div>
+      <div class="rv">
+        <div class="vis"><span class="note">Caso real</span>
+          <div class="cmp" style="aspect-ratio:670/275"><img src="img/c2-antes-h.jpg" alt="Facetas e recontorno, antes" loading="lazy"><img class="af" src="img/c2-depois-h.jpg" alt="Facetas e recontorno, depois" loading="lazy"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg r">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois das facetas e recontorno"></div>
+          <div class="clip"><video src="img/facetas-video.mp4" poster="img/facetas-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do caso de facetas e recontorno"></video><div><b>O caso em vídeo</b><p>Cor, forma e proporção redesenhadas para o rosto do paciente.</p></div></div>
+        </div>
+        <p class="hint">Arraste a linha para os lados para comparar</p>
+      </div>
+    </article>
+
+    <article class="blk" id="estetico">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-brace"/></svg></span><div><h3>Aparelho estético</h3><small>Alinhamento com discrição</small></div></div>
         <p>Os braquetes cerâmicos têm a cor próxima à do dente e quase não aparecem no sorriso. É a escolha de quem quer alinhar os dentes sem abrir mão da estética durante o tratamento.</p>
@@ -291,7 +316,7 @@ footer .logo{font-size:22px}
       <div class="vis rv"><div class="main"><img src="img/orto-estetico-v.jpg" alt="Sorriso com aparelho ortodôntico estético de braquetes cerâmicos" loading="lazy" style="aspect-ratio:4/4.4;object-position:50% 55%"></div></div>
     </article>
 
-    <article class="blk" id="metalico">
+    <article class="blk rev" id="metalico">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-brace"/></svg></span><div><h3>Aparelho metálico</h3><small>Eficiente e personalizável</small></div></div>
         <p>O aparelho fixo metálico é uma opção eficiente para corrigir o alinhamento dos dentes e a mordida. As borrachinhas coloridas deixam o tratamento com a sua personalidade.</p>
@@ -306,7 +331,7 @@ footer .logo{font-size:22px}
       <div class="vis rv"><div class="main"><img src="img/orto-metal-h.jpg" alt="Sorriso com aparelho ortodôntico metálico e borrachinhas rosa" loading="lazy" style="aspect-ratio:4/3.3;object-position:50% 50%"></div></div>
     </article>
 
-    <article class="blk rev" id="reabilitacao">
+    <article class="blk" id="reabilitacao">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-tooth"/></svg></span><div><h3>Reabilitação e prótese</h3><small>Função, conforto e estética de volta</small></div></div>
         <p>Para quem perdeu ou desgastou dentes, a reabilitação devolve a mastigação, o conforto e a confiança para sorrir. Provisórios estéticos garantem que você não fique sem dente durante o tratamento.</p>
