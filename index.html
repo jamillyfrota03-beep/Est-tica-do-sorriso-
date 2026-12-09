@@ -97,6 +97,15 @@ a{color:inherit}
 .cmp:has(input:focus-visible) .kn{outline:2px solid var(--tp2);outline-offset:3px}
 .tg{position:absolute;top:12px;background:rgba(255,255,255,.9);color:var(--cf);font-size:12px;font-weight:600;padding:4px 12px;border-radius:999px;pointer-events:none}
 .tg.l{left:12px}.tg.r{right:12px}
+/* comparador vertical: a linha corre de cima para baixo */
+.vis.tall{max-width:440px;margin-inline:auto}
+.cmp.v .af{clip-path:inset(var(--p) 0 0 0)}
+.cmp.v .ln{top:var(--p);bottom:auto;left:0;right:0;width:auto;height:2px;margin:-1px 0 0}
+.cmp.v .kn{top:var(--p);left:50%;pointer-events:auto;cursor:ns-resize;touch-action:none}
+.cmp.v .kn svg{transform:rotate(90deg)}
+.cmp.v input{pointer-events:none}
+.cmp.v{cursor:pointer}
+.tg.b{top:auto;bottom:12px;left:12px}
 .hint{font-size:13px;color:var(--mute);margin:12px 4px 0;text-align:center}
 
 /* faixa de diferenciais */
@@ -260,10 +269,10 @@ footer .logo{font-size:22px}
         <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em facetas, clareamento ou recontorno. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv">
-        <div class="vis"><span class="note">Caso real</span>
-          <div class="cmp" style="aspect-ratio:4/4.4"><img src="img/c1-antes-v.jpg" alt="Clareamento e recontorno, antes" style="object-position:50% 42%"><img class="af" src="img/c1-depois-v.jpg" alt="Clareamento e recontorno, depois" style="object-position:50% 42%"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg r">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do clareamento e recontorno"></div>
+        <div class="vis tall"><span class="note">Caso real</span>
+          <div class="cmp v" style="aspect-ratio:547/817"><img src="img/c1-antes-v.jpg" alt="Clareamento e recontorno, antes"><img class="af" src="img/c1-depois-v.jpg" alt="Clareamento e recontorno, depois"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg b">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do clareamento e recontorno"></div>
         </div>
-        <p class="hint">Arraste para comparar o antes e o depois</p>
+        <p class="hint">Arraste a linha para cima e para baixo para comparar</p>
       </div>
     </article>
 
@@ -391,7 +400,17 @@ footer .logo{font-size:22px}
   addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
   const cmps = [...document.querySelectorAll(".cmp")];
-  cmps.forEach(c => { const r = c.querySelector("input"), set = () => c.style.setProperty("--p", r.value + "%"); r.addEventListener("input", set); set(); });
+  cmps.forEach(c => { const r = c.querySelector("input"), set = () => c.style.setProperty("--p", r.value + "%"); r.addEventListener("input", set); set();
+    if (!c.classList.contains("v")) return;
+    r.setAttribute("aria-orientation", "vertical");
+    const at = e => { const b = c.getBoundingClientRect(); r.value = Math.min(100, Math.max(0, (e.clientY - b.top) / b.height * 100)); set(); };
+    const kn = c.querySelector(".kn"); let drag = false;
+    kn.addEventListener("pointerdown", e => { drag = true; kn.setPointerCapture(e.pointerId); e.preventDefault(); });
+    kn.addEventListener("pointermove", e => { if (drag) at(e); });
+    kn.addEventListener("pointerup", () => drag = false); kn.addEventListener("pointercancel", () => drag = false);
+    c.addEventListener("click", e => { if (e.target !== kn && !kn.contains(e.target)) at(e); });
+    r.addEventListener("keydown", e => { if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); r.value = +r.value + (e.key === "ArrowDown" ? 5 : -5); set(); } });
+  });
   if (!reduce && "IntersectionObserver" in window) {
     const demo = new IntersectionObserver(es => es.forEach(e => { if (!e.isIntersecting) return; demo.unobserve(e.target);
       const c = e.target, inp = c.querySelector("input"); let t0 = null;
