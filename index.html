@@ -290,6 +290,51 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 .steps div:nth-child(1){border-top-color:#C98F7E}.steps div:nth-child(2){border-top-color:#B89A6A}.steps div:nth-child(3){border-top-color:#9C7F92}.steps div:nth-child(4){border-top-color:#7D8A74}
 /* CTA em degradê */
 .cta .box{background:linear-gradient(120deg,#5E4A3D,#A3604B 70%,#C98F7E)}
+
+/* ===== layout de referência ===== */
+/* topo com cartão de serviços */
+.hero .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,5vw,64px);padding-bottom:clamp(40px,6vw,80px)}
+.svc-card{background:var(--white);border-radius:30px;padding:clamp(20px,3vw,32px);box-shadow:0 30px 70px rgba(94,74,61,.16);border:1px solid var(--line);position:relative}
+.svc-card::before{content:"";position:absolute;inset:-14px 14px 14px -14px;border:1px solid var(--line);border-radius:34px;z-index:-1}
+.svc-h{font:600 12px/1 Manrope,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--tp2);margin:0 0 16px}
+.svc-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.svc-grid a{display:flex;gap:12px;align-items:center;padding:14px;border-radius:18px;text-decoration:none;background:color-mix(in srgb,var(--ac) 8%,#fff);border:1px solid color-mix(in srgb,var(--ac) 18%,transparent);transition:transform .3s,box-shadow .3s,background .3s}
+.svc-grid a:hover{transform:translateY(-3px);box-shadow:0 14px 28px color-mix(in srgb,var(--ac) 25%,transparent);background:color-mix(in srgb,var(--ac) 14%,#fff)}
+.sic{flex:none;width:46px;height:46px;border-radius:14px;background:var(--ac);display:grid;place-items:center}
+.sic svg{width:24px;height:24px;fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.svc-grid b{display:block;font-size:15px;line-height:1.25;color:var(--ink)}
+.svc-grid small{display:block;font-size:12.5px;color:var(--mute);line-height:1.3;margin-top:2px}
+@media(max-width:860px){.hero .grid{grid-template-columns:1fr}.hero{text-align:left}}
+@media(max-width:420px){.svc-grid a{padding:12px 10px;gap:10px}.sic{width:38px;height:38px}.svc-grid b{font-size:14px}}
+/* blocos sem painel, como na referência */
+.blk{background:none;border:0;padding:0;border-radius:0}
+.blocks{gap:clamp(70px,9vw,110px)}
+/* moldura com contorno deslocado */
+.vis{background:none;border:1px solid var(--line);border-radius:30px;padding:clamp(14px,2vw,22px)}
+.vis .main,.vis .cmp,.vis .pair figure{border:6px solid #fff;box-shadow:0 22px 44px rgba(94,74,61,.18)}
+.vis .cmp{border-radius:20px}
+/* foto menor sobreposta */
+.vis.combo{margin-bottom:56px}
+.inset{position:absolute;right:-26px;bottom:-56px;width:44%;border:6px solid #fff;border-radius:18px;overflow:hidden;box-shadow:0 24px 48px rgba(94,74,61,.28);z-index:3;background:var(--nude)}
+.inset video,.inset img{display:block;width:100%;aspect-ratio:9/14;object-fit:cover}
+.inset.wide{width:54%}.inset.wide img{aspect-ratio:4/3}
+.vis.tall .inset{width:52%;right:-40px}
+@media(max-width:860px){.inset{right:-8px;width:42%}.vis.tall .inset{right:-10px;width:46%}}
+.rv.on>.vis.combo{clip-path:none}
+.vis.tall .inset{width:44%;right:-96px;bottom:-30px}
+.vis.combo.h{margin-bottom:170px}
+.vis.combo.h .inset{width:34%;right:-24px;bottom:-165px}
+@media(max-width:860px){
+  .vis.tall.combo{margin-bottom:96px}
+  .vis.tall .inset{right:-6px;width:40%;bottom:-90px}
+  .vis.combo.h{margin-bottom:150px}
+  .vis.combo.h .inset{right:-6px;width:38%;bottom:-150px}
+}
+@media(max-width:520px){
+  .svc-grid a{flex-direction:column;align-items:flex-start;gap:8px}
+  .svc-grid b{font-size:14px;hyphens:auto}
+}
+
 </style>
 </head>
 <body>
@@ -327,7 +372,7 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
 </div></nav>
 
 <!-- HERO -->
-<header class="hero solo"><div class="w">
+<header class="hero"><div class="w">
   <div class="grid">
     <div class="rv">
       <p class="k">Odontologia estética · Ortodontia · Reabilitação</p>
@@ -338,14 +383,17 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
         <a href="#tratamentos" class="btn soft">Ver casos reais</a>
       </div>
     </div>
-  </div>
-  <div class="svcs rv">
-    <a href="#tetraciclina"><span class="ic"><svg><use href="#i-gem"/></svg></span>Facetas em resina</a>
-    <a href="#estetica"><span class="ic"><svg><use href="#i-spark"/></svg></span>Clareamento dental</a>
-    <a href="#facetas"><span class="ic"><svg><use href="#i-shape"/></svg></span>Reanatomização estética</a>
-    <a href="#estetico"><span class="ic"><svg><use href="#i-brace"/></svg></span>Aparelho estético</a>
-    <a href="#metalico"><span class="ic"><svg><use href="#i-brace"/></svg></span>Aparelho metálico</a>
-    <a href="#reabilitacao"><span class="ic"><svg><use href="#i-tooth"/></svg></span>Reabilitação e prótese</a>
+    <div class="svc-card rv">
+      <p class="svc-h">Serviços</p>
+      <nav class="svc-grid" aria-label="Serviços">
+        <a href="#tetraciclina" style="--ac:#A68552"><span class="sic"><svg><use href="#i-gem"/></svg></span><span><b>Facetas em resina</b><small>Cor e forma sob medida</small></span></a>
+        <a href="#estetica" style="--ac:#B07A6E"><span class="sic"><svg><use href="#i-spark"/></svg></span><span><b>Clareamento dental</b><small>Branco natural e seguro</small></span></a>
+        <a href="#facetas" style="--ac:#5E4A3D"><span class="sic"><svg><use href="#i-shape"/></svg></span><span><b>Reanatomização estética</b><small>Proporção e harmonia</small></span></a>
+        <a href="#estetico" style="--ac:#8A6A7C"><span class="sic"><svg><use href="#i-brace"/></svg></span><span><b>Aparelho estético</b><small>Discreto ao sorrir</small></span></a>
+        <a href="#metalico" style="--ac:#6F7D68"><span class="sic"><svg><use href="#i-brace"/></svg></span><span><b>Aparelho metálico</b><small>Eficiente e colorido</small></span></a>
+        <a href="#reabilitacao" style="--ac:#A3604B"><span class="sic"><svg><use href="#i-tooth"/></svg></span><span><b>Reabilitação e prótese</b><small>Prótese total e removível</small></span></a>
+      </nav>
+    </div>
   </div>
 </div></header>
 
@@ -402,8 +450,9 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
         <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em clareamento e reanatomização estética. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv">
-        <div class="vis tall"><span class="note">Caso real</span>
+        <div class="vis combo tall"><span class="note">Caso real</span>
           <div class="cmp v" style="aspect-ratio:547/817"><img src="img/c1-antes-v.jpg" alt="Clareamento e reanatomização, antes"><img class="af" src="img/c1-depois-v.jpg" alt="Clareamento e reanatomização, depois"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg b">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois do clareamento e recontorno"></div>
+          <div class="inset"><video src="img/clareamento-video.mp4" poster="img/clareamento-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do antes e depois do clareamento"></video></div>
         </div>
         <p class="hint">Arraste a linha para cima e para baixo para comparar</p>
       </div>
@@ -454,9 +503,9 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
         <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em aparelho estético. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv">
-      <div class="vis"><span class="note">Caso real</span>
+      <div class="vis combo"><span class="note">Caso real</span>
         <div class="main"><video src="img/estetico-video.mp4" poster="img/estetico-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo de sorriso com aparelho estético de braquetes cerâmicos" style="display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--nude)"></video></div>
-        <div class="main" style="margin-top:12px"><img src="img/orto-estetico-v.jpg" alt="Sorriso com aparelho ortodôntico estético de braquetes cerâmicos" loading="lazy" style="aspect-ratio:16/9;object-position:50% 58%"></div>
+        <div class="inset wide"><img src="img/orto-estetico-v.jpg" alt="Sorriso com aparelho ortodôntico estético de braquetes cerâmicos" loading="lazy" style="aspect-ratio:4/3;object-position:50% 58%"></div>
       </div>
       </div>
     </article>
@@ -488,8 +537,9 @@ mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-re
         <a href="#" class="btn js-whats" data-msg="Olá! Tenho interesse em reabilitação ou prótese. Gostaria de agendar uma avaliação."><svg><use href="#wa"/></svg>Quero saber mais</a>
       </div>
       <div class="rv">
-        <div class="vis"><span class="note">Caso real</span>
+        <div class="vis combo h"><span class="note">Caso real</span>
           <div class="cmp" style="aspect-ratio:900/560"><img src="img/r-antes.jpg" alt="Facetas, reanatomização e prótese, antes" loading="lazy"><img class="af" src="img/r-depois.jpg" alt="Facetas, reanatomização e prótese, depois" loading="lazy"><span class="ln"></span><span class="kn" aria-hidden="true"><svg><use href="#drag"/></svg></span><span class="tg l">Antes</span><span class="tg r">Depois</span><input type="range" min="0" max="100" value="50" aria-label="Comparar antes e depois da reabilitação com prótese"></div>
+          <div class="inset"><video src="img/reab-video.mp4" poster="img/reab-video.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Vídeo do antes e depois da reabilitação"></video></div>
         </div>
         <p class="hint">Arraste para comparar o antes e o depois</p>
       </div>
