@@ -114,6 +114,11 @@ a{color:inherit}
 .hint{font-size:13px;color:var(--mute);margin:12px 4px 0;text-align:center}
 
 /* faixa de diferenciais */
+.feel .list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;max-width:900px;margin:36px auto 0;padding:0;list-style:none}
+.feel .list li{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:18px 22px;font-size:16px;color:var(--ink);line-height:1.5}
+.feel .list li::before{content:"“";font:italic 500 30px/0 "Playfair Display";color:var(--tp);margin-right:6px;vertical-align:-10px}
+.feel .close{max-width:640px;margin:34px auto 0;text-align:center;font:italic 500 clamp(20px,2.4vw,26px)/1.4 "Playfair Display";color:var(--cf)}
+@media(max-width:700px){.feel .list{grid-template-columns:1fr}}
 .why{background:var(--cf);color:#F4ECE4}
 .why .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
 .why h3{color:var(--white);font-size:22px;margin:14px 0 6px}
@@ -231,8 +236,8 @@ footer .logo{font-size:22px}
   <div class="grid">
     <div class="rv">
       <p class="k">Odontologia estética · Ortodontia · Reabilitação</p>
-      <h1>Realce seu sorriso com <em>naturalidade, segurança</em> e sofisticação.</h1>
-      <p class="sub">Tratamentos pensados para o seu rosto e o seu jeito de sorrir, com atendimento individual do primeiro contato ao resultado.</p>
+      <h1>Volte a sorrir <em>sem pensar duas vezes</em>, em qualquer foto.</h1>
+      <p class="sub">Um sorriso bonito, natural e com a sua cara. Feito com calma, do primeiro contato ao resultado, para você se olhar no espelho e se reconhecer.</p>
       <div class="acts">
         <a href="#" class="btn js-whats"><svg><use href="#wa"/></svg>Agende sua avaliação</a>
         <a href="#descubra" class="btn soft">Descubra seu tratamento</a>
@@ -254,18 +259,33 @@ footer .logo{font-size:22px}
   </div>
 </div></header>
 
+<!-- VOCÊ SE RECONHECE -->
+<section class="band feel" id="voce"><div class="w">
+  <div class="ctr">
+    <h2 class="rv">Você se reconhece em alguma dessas frases?</h2>
+    <p class="lead rv">Muita gente convive com isso em silêncio durante anos.</p>
+  </div>
+  <ul class="list">
+    <li class="rv">Nas fotos, eu sorrio de boca fechada.</li>
+    <li class="rv">Quando dou risada, coloco a mão na frente da boca.</li>
+    <li class="rv">Já desisti de clareamento porque as manchas não saíam.</li>
+    <li class="rv">Tenho medo de fazer facetas e ficar com dente artificial.</li>
+  </ul>
+  <p class="close rv">Seu sorriso não precisa ser motivo de vergonha. Ele pode voltar a ser seu.</p>
+</div></section>
+
 <!-- TRATAMENTOS -->
 <section class="band" id="tratamentos"><div class="w">
   <div class="ctr">
-    <h2 class="rv">Você está pronta(o) para sorrir com mais confiança?</h2>
-    <p class="lead rv">Conheça os tratamentos de odontologia estética, ortodontia e reabilitação.</p>
+    <h2 class="rv">Cada sorriso tem uma história. Veja algumas.</h2>
+    <p class="lead rv">Casos reais de pessoas que decidiram parar de esconder o sorriso.</p>
   </div>
 
   <div class="blocks">
     <article class="blk" id="estetica">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Clareamento e recontorno</h3><small>Um sorriso mais claro e harmônico</small></div></div>
-        <p>O clareamento devolve o branco natural dos dentes e o recontorno ajusta pequenas diferenças de formato e tamanho. Juntos, deixam o sorriso mais claro e harmônico sem mudar quem você é.</p>
+        <p>Às vezes, o que incomoda é um detalhe: um dente mais amarelado, uma ponta desigual. O clareamento devolve o branco natural e o recontorno ajusta essas pequenas diferenças. O sorriso fica mais leve e harmônico, sem mudar quem você é.</p>
         <ul>
           <li>Clareamento de consultório e caseiro supervisionado</li>
           <li>Ajuste fino de formato e proporção dos dentes</li>
@@ -285,7 +305,7 @@ footer .logo{font-size:22px}
     <article class="blk rev" id="facetas">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-gem"/></svg></span><div><h3>Facetas e recontorno</h3><small>Cor, forma e proporção redesenhadas</small></div></div>
-        <p>As facetas em resina corrigem cor, formato, tamanho e pequenos espaços entre os dentes. Com o recontorno, o sorriso ganha proporção e harmonia, pensado para o seu rosto.</p>
+        <p>Para quem sempre quis mudar o sorriso, mas tem medo de ficar artificial. As facetas em resina corrigem cor, formato, tamanho e pequenos espaços, e o recontorno traz proporção. O objetivo é que as pessoas notem que você está mais bonita(o), não que você "fez os dentes".</p>
         <ul>
           <li>Desgaste mínimo ou nenhum na maioria dos casos</li>
           <li>Correção de cor, forma e pequenos espaços</li>
@@ -302,7 +322,7 @@ footer .logo{font-size:22px}
     <article class="blk" id="tetraciclina">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Manchas por tetraciclina</h3><small>Cor uniforme em casos complexos</small></div></div>
-        <p>As manchas causadas por tetraciclina ficam dentro da estrutura do dente e não saem com limpeza nem só com clareamento. Com facetas em resina, a cor volta a ser uniforme e luminosa, com textura e brilho naturais.</p>
+        <p>Se você já tentou de tudo e as manchas continuam, a culpa não é sua. As manchas por tetraciclina ficam dentro do dente e não saem com limpeza nem só com clareamento. Com facetas em resina, a cor volta a ser uniforme e luminosa, com textura e brilho naturais.</p>
         <ul>
           <li>Indicado para manchas acinzentadas ou em faixas</li>
           <li>Cor uniforme, sem aspecto artificial</li>
@@ -324,7 +344,7 @@ footer .logo{font-size:22px}
     <article class="blk rev" id="estetico">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-brace"/></svg></span><div><h3>Aparelho estético</h3><small>Alinhamento com discrição</small></div></div>
-        <p>Os braquetes cerâmicos têm a cor próxima à do dente e quase não aparecem no sorriso. É a escolha de quem quer alinhar os dentes sem abrir mão da estética durante o tratamento.</p>
+        <p>Alinhar os dentes não precisa significar meses escondendo o sorriso. Os braquetes cerâmicos têm a cor próxima à do dente e quase não aparecem, para você seguir trabalhando, saindo e tirando fotos com tranquilidade durante o tratamento.</p>
         <ul>
           <li>Braquetes cerâmicos, discretos ao sorrir</li>
           <li>Dentes alinhados e mordida equilibrada</li>
@@ -339,7 +359,7 @@ footer .logo{font-size:22px}
     <article class="blk small" id="metalico">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-brace"/></svg></span><div><h3>Aparelho metálico</h3><small>Eficiente e personalizável</small></div></div>
-        <p>O aparelho fixo metálico é uma opção eficiente para corrigir o alinhamento dos dentes e a mordida. As borrachinhas coloridas deixam o tratamento com a sua personalidade.</p>
+        <p>Dentes alinhados mudam o sorriso e também a forma de mastigar e de cuidar da boca. O aparelho metálico é uma opção eficiente para corrigir alinhamento e mordida, e as borrachinhas coloridas deixam o caminho com a sua personalidade.</p>
         <ul>
           <li>Tratamento eficiente para diversos casos</li>
           <li>Borrachinhas na cor que você escolher</li>
@@ -354,7 +374,7 @@ footer .logo{font-size:22px}
     <article class="blk rev" id="reabilitacao">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-tooth"/></svg></span><div><h3>Reabilitação e prótese</h3><small>Função, conforto e estética de volta</small></div></div>
-        <p>Para quem perdeu ou desgastou dentes, a reabilitação devolve a mastigação, o conforto e a confiança para sorrir. Provisórios estéticos garantem que você não fique sem dente durante o tratamento.</p>
+        <p>Perder ou desgastar dentes mexe com a mastigação e com a autoestima. A reabilitação devolve o conforto para comer o que você gosta e a segurança para sorrir e conversar sem receio. Com provisórios estéticos, você não fica sem dente durante o tratamento.</p>
         <ul>
           <li>Próteses fixas, removíveis e totais</li>
           <li>Provisórios estéticos desde as primeiras etapas</li>
@@ -376,9 +396,9 @@ footer .logo{font-size:22px}
 
 <!-- DIFERENCIAIS -->
 <section class="why band"><div class="w grid">
-  <div class="rv"><span class="ic"><svg><use href="#i-plan"/></svg></span><h3>Avaliação completa</h3><p>Exame, fotos e uma conversa sem pressa para entender o que você deseja.</p></div>
-  <div class="rv"><span class="ic"><svg><use href="#i-shield"/></svg></span><h3>Resultado natural</h3><p>Cor, forma e proporção pensadas para o seu rosto. Bonito sem parecer artificial.</p></div>
-  <div class="rv"><span class="ic"><svg><use href="#i-heart"/></svg></span><h3>Atendimento individual</h3><p>Hora marcada, tempo para conversar e acompanhamento depois do resultado.</p></div>
+  <div class="rv"><span class="ic"><svg><use href="#i-plan"/></svg></span><h3>Escuta de verdade</h3><p>Antes de qualquer procedimento, uma conversa sem pressa para entender o que te incomoda e o que você sonha.</p></div>
+  <div class="rv"><span class="ic"><svg><use href="#i-shield"/></svg></span><h3>Natural, com a sua cara</h3><p>Cor, forma e proporção pensadas para o seu rosto. Bonito sem parecer artificial.</p></div>
+  <div class="rv"><span class="ic"><svg><use href="#i-heart"/></svg></span><h3>Sem julgamento</h3><p>Não importa há quanto tempo você esconde o sorriso. Aqui você é recebida(o) com respeito e acompanhada(o) até depois do resultado.</p></div>
 </div></section>
 
 <!-- QUIZ -->
@@ -395,10 +415,10 @@ footer .logo{font-size:22px}
 <section class="band" id="como-funciona" style="background:var(--bg2)"><div class="w">
   <div class="ctr"><h2 class="rv">Como funciona</h2><p class="lead rv">Do primeiro contato ao novo sorriso, em quatro etapas.</p></div>
   <div class="steps">
-    <div class="rv"><b>1</b><h4>Contato</h4><p>Você chama no WhatsApp e escolhe o melhor horário para a avaliação.</p></div>
+    <div class="rv"><b>1</b><h4>Contato</h4><p>Você manda uma mensagem no WhatsApp, do seu jeito, sem compromisso.</p></div>
     <div class="rv"><b>2</b><h4>Avaliação</h4><p>Exame completo, fotos e uma conversa sem pressa sobre o que você deseja.</p></div>
     <div class="rv"><b>3</b><h4>Planejamento</h4><p>Plano de tratamento e orçamento claros, sem surpresas.</p></div>
-    <div class="rv"><b>4</b><h4>Transformação</h4><p>Execução cuidadosa de cada detalhe e acompanhamento depois.</p></div>
+    <div class="rv"><b>4</b><h4>Transformação</h4><p>Execução cuidadosa de cada detalhe, até você se reconhecer no espelho.</p></div>
   </div>
 </div></section>
 
@@ -417,7 +437,7 @@ footer .logo{font-size:22px}
 <!-- CTA -->
 <section class="cta" id="agendar" style="padding-bottom:clamp(48px,7vw,90px)"><div class="w">
   <div class="box rv">
-    <div><h2>Seu novo sorriso começa com uma avaliação.</h2><p>Agende pelo WhatsApp e receba o planejamento do seu caso, com cada etapa explicada.</p></div>
+    <div><h2>Você não precisa esconder o sorriso por mais tempo.</h2><p>O primeiro passo é uma conversa. Mande uma mensagem no WhatsApp e agende sua avaliação, com cada etapa explicada.</p></div>
     <a href="#" class="btn js-whats"><svg><use href="#wa"/></svg>Agende sua avaliação</a>
   </div>
 </div></section>
