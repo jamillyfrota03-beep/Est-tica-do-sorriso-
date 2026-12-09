@@ -194,6 +194,51 @@ footer .logo{font-size:22px}
   .nav .btn span{display:none}
 }
 @media(max-width:520px){.svcs a{font-size:14px;gap:10px;padding:10px}.ic{width:40px;height:40px}.opts,.steps{grid-template-columns:1fr}}
+
+/* ===== hierarquia e animações ===== */
+.prog{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--tp),var(--cf));z-index:30}
+.txt p.hook{font:italic 500 clamp(22px,2.3vw,28px)/1.3 "Playfair Display",Georgia,serif;color:var(--cf);margin:26px 0 0;text-wrap:balance;position:relative;padding-left:20px}
+.txt p.hook::before{content:"";position:absolute;left:0;top:.2em;bottom:.2em;width:3px;border-radius:3px;background:var(--tp);transform:scaleY(0);transform-origin:top;transition:transform .9s .3s cubic-bezier(.2,.7,.2,1)}
+.txt.on p.hook::before{transform:scaleY(1)}
+.txt p.hook+p{font-size:16.5px;margin-top:14px}
+mark{background:linear-gradient(transparent 58%,rgba(196,166,140,.45) 58%) no-repeat 0 0/0% 100%;color:var(--ink);font-weight:600;padding:0 2px;transition:background-size 1.1s .5s cubic-bezier(.2,.7,.2,1)}
+.on mark,.on .on mark{background-size:100% 100%}
+.feel .close mark{color:var(--cf);font-weight:500}
+/* lista em cascata */
+.txt li{opacity:0;transform:translateX(-14px);transition:opacity .6s,transform .7s cubic-bezier(.2,.7,.2,1)}
+.txt.on li{opacity:1;transform:none}
+.txt.on li:nth-child(1){transition-delay:.35s}.txt.on li:nth-child(2){transition-delay:.47s}.txt.on li:nth-child(3){transition-delay:.59s}.txt.on li:nth-child(4){transition-delay:.71s}
+/* cartão de título */
+.txt .ttl{transform:translateY(10px) scale(.96);opacity:0;transition:transform .8s cubic-bezier(.2,.7,.2,1),opacity .6s}
+.txt.on .ttl{transform:none;opacity:1}
+/* palavras que surgem */
+.split.rv{opacity:1;transform:none}
+.wd{display:inline-block;opacity:0;transform:translateY(.45em);filter:blur(4px);transition:opacity .7s,transform .8s cubic-bezier(.2,.7,.2,1),filter .7s}
+.on .wd,.split.on .wd{opacity:1;transform:none;filter:none}
+/* fotos revelam como cortina */
+.vis.rv,.rv>.vis{clip-path:inset(0 0 100% 0 round 28px);transition:clip-path 1.2s cubic-bezier(.7,0,.2,1)}
+.vis.rv.on,.rv.on>.vis{clip-path:inset(-20px -20px -20px -20px round 28px)}
+.vis img,.vis video{transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
+.vis:hover .main img,.vis:hover .main video,.vis:hover .pair img{transform:scale(1.04)}
+.vis .main,.pair figure{overflow:hidden}
+/* frases "você se reconhece" */
+.feel .list li{font:italic 500 19px/1.45 "Playfair Display",Georgia,serif;color:var(--cf);transition:transform .35s,box-shadow .35s,border-color .35s,opacity .9s}
+.feel .list li:hover{transform:translateY(-4px) rotate(-.4deg);box-shadow:0 18px 34px rgba(94,74,61,.12);border-color:var(--tp)}
+.feel .list li.rv{transform:translateY(24px) scale(.97)}
+.feel .list li.rv.on{transform:none}
+.feel .list li.rv.on:hover{transform:translateY(-4px) rotate(-.4deg)}
+/* brilho nos botões */
+.btn{position:relative;overflow:hidden}
+.btn:not(.soft)::after{content:"";position:absolute;top:0;bottom:0;left:-60%;width:40%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.35),transparent);transform:skewX(-20deg);animation:shine 5s ease-in-out infinite}
+@keyframes shine{0%,70%{left:-60%}100%{left:130%}}
+/* detalhes do topo */
+.art .chip{animation:float 5s ease-in-out infinite}
+.art .disc{animation:breathe 9s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+@keyframes breathe{50%{transform:scale(1.03)}}
+.why .ic{transition:transform .4s}.why div:hover .ic{transform:translateY(-4px) rotate(-6deg)}
+.steps b{transition:transform .4s}.steps div:hover b{transform:scale(1.12)}
+@media (prefers-reduced-motion:reduce){.wd,.txt li,.txt .ttl{opacity:1;transform:none;filter:none}.vis.rv,.rv>.vis{clip-path:none}mark{background-size:100% 100%}.prog{display:none}}
 </style>
 </head>
 <body>
@@ -220,6 +265,7 @@ footer .logo{font-size:22px}
   <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-4.7-8-10.2C4 7 6 5 8.5 5c1.6 0 2.8.8 3.5 2 .7-1.2 1.9-2 3.5-2C18 5 20 7 20 9.8 20 15.3 12 20 12 20z"/></symbol>
 </svg>
 
+<div class="prog" id="prog" aria-hidden="true"></div>
 <nav class="nav" id="nav"><div class="w">
   <a href="#" class="logo">Estética do Sorriso</a>
   <ul>
@@ -236,8 +282,8 @@ footer .logo{font-size:22px}
   <div class="grid">
     <div class="rv">
       <p class="k">Odontologia estética · Ortodontia · Reabilitação</p>
-      <h1>Volte a sorrir <em>sem pensar duas vezes</em>, em qualquer foto.</h1>
-      <p class="sub">Um sorriso bonito, natural e com a sua cara. Feito com calma, do primeiro contato ao resultado, para você se olhar no espelho e se reconhecer.</p>
+      <h1 class="split">Volte a sorrir <em>sem pensar duas vezes</em>, em qualquer foto.</h1>
+      <p class="sub">Um sorriso bonito, natural e <mark>com a sua cara</mark>. Feito com calma, do primeiro contato ao resultado, para você se olhar no espelho e se reconhecer.</p>
       <div class="acts">
         <a href="#" class="btn js-whats"><svg><use href="#wa"/></svg>Agende sua avaliação</a>
         <a href="#descubra" class="btn soft">Descubra seu tratamento</a>
@@ -262,7 +308,7 @@ footer .logo{font-size:22px}
 <!-- VOCÊ SE RECONHECE -->
 <section class="band feel" id="voce"><div class="w">
   <div class="ctr">
-    <h2 class="rv">Você se reconhece em alguma dessas frases?</h2>
+    <h2 class="rv split">Você se reconhece em alguma dessas frases?</h2>
     <p class="lead rv">Muita gente convive com isso em silêncio durante anos.</p>
   </div>
   <ul class="list">
@@ -271,13 +317,13 @@ footer .logo{font-size:22px}
     <li class="rv">Já desisti de clareamento porque as manchas não saíam.</li>
     <li class="rv">Tenho medo de fazer facetas e ficar com dente artificial.</li>
   </ul>
-  <p class="close rv">Seu sorriso não precisa ser motivo de vergonha. Ele pode voltar a ser seu.</p>
+  <p class="close rv">Seu sorriso não precisa ser motivo de vergonha. <mark>Ele pode voltar a ser seu.</mark></p>
 </div></section>
 
 <!-- TRATAMENTOS -->
 <section class="band" id="tratamentos"><div class="w">
   <div class="ctr">
-    <h2 class="rv">Cada sorriso tem uma história. Veja algumas.</h2>
+    <h2 class="rv split">Cada sorriso tem uma história. Veja algumas.</h2>
     <p class="lead rv">Casos reais de pessoas que decidiram parar de esconder o sorriso.</p>
   </div>
 
@@ -285,7 +331,8 @@ footer .logo{font-size:22px}
     <article class="blk" id="estetica">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Clareamento e recontorno</h3><small>Um sorriso mais claro e harmônico</small></div></div>
-        <p>Às vezes, o que incomoda é um detalhe: um dente mais amarelado, uma ponta desigual. O clareamento devolve o branco natural e o recontorno ajusta essas pequenas diferenças. O sorriso fica mais leve e harmônico, sem mudar quem você é.</p>
+        <p class="hook">Às vezes, o que incomoda é só um detalhe.</p>
+        <p>Um dente mais amarelado, uma ponta desigual. O <mark>clareamento devolve o branco natural</mark> e o recontorno ajusta essas pequenas diferenças. O sorriso fica mais leve, <mark>sem mudar quem você é</mark>.</p>
         <ul>
           <li>Clareamento de consultório e caseiro supervisionado</li>
           <li>Ajuste fino de formato e proporção dos dentes</li>
@@ -305,7 +352,8 @@ footer .logo{font-size:22px}
     <article class="blk rev" id="facetas">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-gem"/></svg></span><div><h3>Facetas e recontorno</h3><small>Cor, forma e proporção redesenhadas</small></div></div>
-        <p>Para quem sempre quis mudar o sorriso, mas tem medo de ficar artificial. As facetas em resina corrigem cor, formato, tamanho e pequenos espaços, e o recontorno traz proporção. O objetivo é que as pessoas notem que você está mais bonita(o), não que você "fez os dentes".</p>
+        <p class="hook">Mudar o sorriso sem medo de ficar artificial.</p>
+        <p>As facetas em resina corrigem cor, formato, tamanho e pequenos espaços, e o recontorno traz proporção. O objetivo é que as pessoas notem que <mark>você está mais bonita(o)</mark>, não que você “fez os dentes”.</p>
         <ul>
           <li>Desgaste mínimo ou nenhum na maioria dos casos</li>
           <li>Correção de cor, forma e pequenos espaços</li>
@@ -322,7 +370,8 @@ footer .logo{font-size:22px}
     <article class="blk" id="tetraciclina">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-spark"/></svg></span><div><h3>Manchas por tetraciclina</h3><small>Cor uniforme em casos complexos</small></div></div>
-        <p>Se você já tentou de tudo e as manchas continuam, a culpa não é sua. As manchas por tetraciclina ficam dentro do dente e não saem com limpeza nem só com clareamento. Com facetas em resina, a cor volta a ser uniforme e luminosa, com textura e brilho naturais.</p>
+        <p class="hook">Se você já tentou de tudo e as manchas continuam, a culpa não é sua.</p>
+        <p>As manchas por tetraciclina ficam <mark>dentro do dente</mark> e não saem com limpeza nem só com clareamento. Com facetas em resina, a cor volta a ser <mark>uniforme e luminosa</mark>, com textura e brilho naturais.</p>
         <ul>
           <li>Indicado para manchas acinzentadas ou em faixas</li>
           <li>Cor uniforme, sem aspecto artificial</li>
@@ -344,7 +393,8 @@ footer .logo{font-size:22px}
     <article class="blk rev" id="estetico">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-brace"/></svg></span><div><h3>Aparelho estético</h3><small>Alinhamento com discrição</small></div></div>
-        <p>Alinhar os dentes não precisa significar meses escondendo o sorriso. Os braquetes cerâmicos têm a cor próxima à do dente e quase não aparecem, para você seguir trabalhando, saindo e tirando fotos com tranquilidade durante o tratamento.</p>
+        <p class="hook">Alinhar os dentes sem passar meses escondendo o sorriso.</p>
+        <p>Os braquetes cerâmicos têm a cor próxima à do dente e <mark>quase não aparecem</mark>. Você segue trabalhando, saindo e tirando fotos com tranquilidade durante o tratamento.</p>
         <ul>
           <li>Braquetes cerâmicos, discretos ao sorrir</li>
           <li>Dentes alinhados e mordida equilibrada</li>
@@ -362,7 +412,8 @@ footer .logo{font-size:22px}
     <article class="blk small" id="metalico">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-brace"/></svg></span><div><h3>Aparelho metálico</h3><small>Eficiente e personalizável</small></div></div>
-        <p>Dentes alinhados mudam o sorriso e também a forma de mastigar e de cuidar da boca. O aparelho metálico é uma opção eficiente para corrigir alinhamento e mordida, e as borrachinhas coloridas deixam o caminho com a sua personalidade.</p>
+        <p class="hook">Dentes alinhados mudam o sorriso e a mastigação.</p>
+        <p>O aparelho metálico é uma opção <mark>eficiente</mark> para corrigir alinhamento e mordida, e as borrachinhas coloridas deixam o caminho com <mark>a sua personalidade</mark>.</p>
         <ul>
           <li>Tratamento eficiente para diversos casos</li>
           <li>Borrachinhas na cor que você escolher</li>
@@ -377,7 +428,8 @@ footer .logo{font-size:22px}
     <article class="blk rev" id="reabilitacao">
       <div class="txt rv">
         <div class="ttl"><span class="ic"><svg><use href="#i-tooth"/></svg></span><div><h3>Reabilitação e prótese</h3><small>Função, conforto e estética de volta</small></div></div>
-        <p>Perder ou desgastar dentes mexe com a mastigação e com a autoestima. A reabilitação devolve o conforto para comer o que você gosta e a segurança para sorrir e conversar sem receio. Com provisórios estéticos, você não fica sem dente durante o tratamento.</p>
+        <p class="hook">Voltar a comer o que gosta e a sorrir sem receio.</p>
+        <p>Perder ou desgastar dentes mexe com a mastigação e com a autoestima. A reabilitação devolve o <mark>conforto</mark> e a <mark>segurança para sorrir e conversar</mark>. Com provisórios estéticos, você não fica sem dente durante o tratamento.</p>
         <ul>
           <li>Próteses fixas, removíveis e totais</li>
           <li>Provisórios estéticos desde as primeiras etapas</li>
@@ -408,7 +460,7 @@ footer .logo{font-size:22px}
 <section class="band" id="descubra"><div class="w quiz">
   <div>
     <p class="k rv">Em 30 segundos</p>
-    <h2 class="rv">Descubra o tratamento ideal para o seu sorriso</h2>
+    <h2 class="rv split">Descubra o tratamento ideal para o seu sorriso</h2>
     <p class="lead rv">Responda três perguntas rápidas e receba uma indicação inicial. A confirmação vem na avaliação, com o planejamento do seu caso.</p>
   </div>
   <div class="qbox rv" id="qbox" aria-live="polite"></div>
@@ -416,7 +468,7 @@ footer .logo{font-size:22px}
 
 <!-- COMO FUNCIONA -->
 <section class="band" id="como-funciona" style="background:var(--bg2)"><div class="w">
-  <div class="ctr"><h2 class="rv">Como funciona</h2><p class="lead rv">Do primeiro contato ao novo sorriso, em quatro etapas.</p></div>
+  <div class="ctr"><h2 class="rv split">Como funciona</h2><p class="lead rv">Do primeiro contato ao novo sorriso, em quatro etapas.</p></div>
   <div class="steps">
     <div class="rv"><b>1</b><h4>Contato</h4><p>Você manda uma mensagem no WhatsApp, do seu jeito, sem compromisso.</p></div>
     <div class="rv"><b>2</b><h4>Avaliação</h4><p>Exame completo, fotos e uma conversa sem pressa sobre o que você deseja.</p></div>
@@ -427,7 +479,7 @@ footer .logo{font-size:22px}
 
 <!-- FAQ -->
 <section class="band" id="duvidas"><div class="w">
-  <div class="ctr"><h2 class="rv">Perguntas frequentes</h2></div>
+  <div class="ctr"><h2 class="rv split">Perguntas frequentes</h2></div>
   <div class="faq">
     <details><summary>As facetas em resina desgastam os dentes?</summary><p>Na maioria dos casos o desgaste é mínimo ou nenhum. Isso é definido na avaliação, de acordo com o seu sorriso.</p></details>
     <details><summary>O resultado fica natural?</summary><p>Sim. O planejamento considera o formato do rosto, os lábios e o tom de pele, para o sorriso ficar harmônico e com a sua identidade.</p></details>
@@ -455,6 +507,32 @@ footer .logo{font-size:22px}
   const waLink = msg => WHATSAPP_NUMERO ? "https://wa.me/" + WHATSAPP_NUMERO + "?text=" + encodeURIComponent(msg) : "#agendar";
   const setLink = (a, msg) => { a.href = waLink(msg); if (WHATSAPP_NUMERO) { a.target = "_blank"; a.rel = "noopener"; } };
   document.querySelectorAll(".js-whats").forEach(a => setLink(a, a.dataset.msg || WHATSAPP_MENSAGEM));
+
+
+  // palavras dos títulos surgem uma a uma
+  document.querySelectorAll(".split").forEach(el => {
+    let i = 0;
+    const walk = n => [...n.childNodes].forEach(c => {
+      if (c.nodeType === 3) {
+        const frag = document.createDocumentFragment();
+        c.textContent.split(/(\s+)/).forEach(t => {
+          if (!t) return;
+          if (/^\s+$/.test(t)) { frag.append(t); return; }
+          const sp = document.createElement("span"); sp.className = "wd"; sp.textContent = t;
+          sp.style.transitionDelay = (i++ * 0.07) + "s"; frag.append(sp);
+        });
+        c.replaceWith(frag);
+      } else if (c.nodeType === 1) walk(c);
+    });
+    walk(el);
+  });
+  // títulos sem .rv (hero) entram ao carregar
+  requestAnimationFrame(() => setTimeout(() => document.querySelectorAll("h1.split").forEach(h => h.classList.add("on")), 150));
+  // frases em cascata
+  document.querySelectorAll(".feel .list li").forEach((li, i) => { li.style.transitionDelay = (i * .12) + "s"; li.addEventListener("transitionend", () => li.style.transitionDelay = "", { once: true }); });
+  // barra de progresso de leitura
+  const prog = document.getElementById("prog");
+  addEventListener("scroll", () => { const h = document.documentElement.scrollHeight - innerHeight; prog.style.transform = "scaleX(" + (h > 0 ? scrollY / h : 0) + ")"; }, { passive: true });
 
   const rvs = [...document.querySelectorAll(".rv")];
   if ("IntersectionObserver" in window) {
